@@ -5,13 +5,22 @@
         <link>https://blog.weearc.top/categories/kde/</link>
         <description>Recent content in Kde on weearc 的个人博客</description>
         <language>zh</language>
-        <lastBuildDate>Mon, 02 Jul 2018 21:21:49 +0000</lastBuildDate>
+        <lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0800</lastBuildDate>
             <atom:link href="https://blog.weearc.top/categories/kde/index.xml" rel="self" type="application/rss+xml" />
+            
+            <item>
+                <title>捡起来老将 openSUSE Tumbleweed 滚滚系统先</title>
+                <link>https://blog.weearc.top/posts/3287824328/</link>
+                <pubDate>Thu, 03 Dec 2026 00:00:00 +0800</pubDate>
+                <guid>https://blog.weearc.top/posts/3287824328/</guid>
+                <description>其实已经有相当长的一段时间没有使用 Linux 作为日常系统，主要是因为读研之后不得不长期生活在 Windows 下，各种仪器的软件不说，处理数据的一众软件在 Linux 下也没有什么特别好的替代品。然后我的 openSUSE Tumbleweed 就这么被晾了差不多八个月。</description>
+            </item>
+            
             
             <item>
                 <title>archlinux安装配置(2)</title>
                 <link>https://blog.weearc.top/posts/60769/</link>
-                <pubDate>Mon, 02 Jul 2018 21:21:49 +0000</pubDate>
+                <pubDate>Mon, 02 Jul 2018 21:21:49 +0800</pubDate>
                 <guid>https://blog.weearc.top/posts/60769/</guid>
                 <description>上一次我们配置了基础系统，这一次我们需要进行进一步的配置以使这个系统能够进行日称使用，至少来讲，不能出大问题。我们在上次的安装中已经结束了基础环境的配置。但是仍然需要后续的一些准备。</description>
             </item>

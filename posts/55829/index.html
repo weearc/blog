@@ -44,7 +44,7 @@
 
 
   
-  <link rel="stylesheet" href="https://blog.weearc.top/css/main.min.f4b139ea0473315386cc02147624acf636e0bf2f8e158b9117b34dc6561b5186.css" integrity="sha256-9LE56gRzMVOGzAIUdiSs9jbgvy&#43;OFYuRF7NNxlYbUYY=" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://blog.weearc.top/css/main.min.22e99381b35172b0c2742be0fae03ea297a6485aff71e823e83319d0920bb91e.css" integrity="sha256-IumTgbNRcrDCdCvg&#43;uA&#43;opemSFr/cegj6DMZ0JILuR4=" crossorigin="anonymous">
 
       <script src="/js/main.0874042423dd9ab200782a566d5ddf54fc16fddb704d4ce32538df91d51151f5.js" integrity="sha256-CHQEJCPdmrIAeCpWbV3fVPwW/dtwTUzjJTjfkdURUfU=" crossorigin="anonymous" defer></script>
 
@@ -106,7 +106,7 @@
       
       
       
-      <span datetime="2018-08-25T16:04:16&#43;00:00">Aug. 25, 2018</span>
+      <span datetime="2018-08-25T16:04:16&#43;08:00">Aug. 25, 2018</span>
       <span class="post-time">
         <span class="post-meta-item-text"> | </span>
         <span class="post-meta-item-icon">
@@ -155,18 +155,18 @@
 <p>为什么？因为你要是仔细观察就会发现不光是安装程序和协议，就连官网本身都并不相同（不只是语言），国内官网是被阉割过的。因此想要下载Mozilla软件请一定要认准Mozilla的官方地址，根据其性质是以org域名。<a href="https://www.mozilla.org/zh-CN/firefox/">传送门</a>。Mozilla有CDN加持，国内访问速度尚可。
 接下来就是直接将页面拖到最低端，选择 <a href="https://www.mozilla.org/zh-CN/firefox/channel/desktop/"><strong>Beta、Nightly、Developer Edition</strong></a>然后找到那个非常酷炫的nightly图标，点进去进行下载。
 Mozilla会在你进行下载的时候对系统进行判断，Linux下载后会得到一个以tar.bz2作为扩展名的归档文件。直接移动到/opt目录下面，获取root权限并解压：</p>
-<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;">
+<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;">
 <table style="border-spacing:0;padding:0;margin:0;border:0;"><tr><td style="vertical-align:top;padding:0;margin:0;border:0;">
-<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
 </span></code></pre></td>
 <td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
-<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>tar -xvf firefox-nightly-版本号.0a1.tar.bz2
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>tar -xvf firefox-nightly-版本号.0a1.tar.bz2
 </span></span></code></pre></td></tr></table>
 </div>
 </div><p>我这里写版本号诸君都能看懂吧，不要傻乎乎地复制粘贴。解压后会自动生成目录Firefox，此时在家目录下建立Firefox-nightly.desktop文件并填入以下内容（遵循X11标准，部分是KDE标准，DBUS部分可以不用理会）</p>
-<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;">
+<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;">
 <table style="border-spacing:0;padding:0;margin:0;border:0;"><tr><td style="vertical-align:top;padding:0;margin:0;border:0;">
-<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f"> 1
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f"> 1
 </span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f"> 2
 </span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f"> 3
 </span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f"> 4
@@ -188,7 +188,7 @@ Mozilla会在你进行下载的时候对系统进行判断，Linux下载后会�
 </span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">20
 </span></code></pre></td>
 <td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
-<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span><span style="color:#666">[</span>Desktop Entry<span style="color:#666">]</span>
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span><span style="color:#666">[</span>Desktop Entry<span style="color:#666">]</span>
 </span></span><span style="display:flex;"><span>Comment<span style="color:#666">[</span>zh_CN<span style="color:#666">]=</span>
 </span></span><span style="display:flex;"><span><span style="color:#b8860b">Comment</span><span style="color:#666">=</span>
 </span></span><span style="display:flex;"><span><span style="color:#b8860b">Exec</span><span style="color:#666">=</span>/opt/firefox/firefox
@@ -211,9 +211,9 @@ Mozilla会在你进行下载的时候对系统进行判断，Linux下载后会�
 </span></span></code></pre></td></tr></table>
 </div>
 </div><p>这里需要注意一点就是我偷懒了，实际上的写法应该参考archlinuxCN的Firefox-nightly.desktop：</p>
-<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;">
+<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;">
 <table style="border-spacing:0;padding:0;margin:0;border:0;"><tr><td style="vertical-align:top;padding:0;margin:0;border:0;">
-<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f"> 1
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f"> 1
 </span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f"> 2
 </span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f"> 3
 </span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f"> 4
@@ -238,7 +238,7 @@ Mozilla会在你进行下载的时候对系统进行判断，Linux下载后会�
 </span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">23
 </span></code></pre></td>
 <td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
-<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span><span style="color:#666">[</span>Desktop Entry<span style="color:#666">]</span>
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span><span style="color:#666">[</span>Desktop Entry<span style="color:#666">]</span>
 </span></span><span style="display:flex;"><span><span style="color:#b8860b">Name</span><span style="color:#666">=</span>Firefox Nightly
 </span></span><span style="display:flex;"><span><span style="color:#b8860b">GenericName</span><span style="color:#666">=</span>Web Browser
 </span></span><span style="display:flex;"><span>Comment<span style="color:#666">[</span>zh_CN<span style="color:#666">]=</span>浏览互联网
@@ -271,16 +271,16 @@ Mozilla会在你进行下载的时候对系统进行判断，Linux下载后会�
 <p>很简单，如果通过Firefox下载浏览器新版本的话能够直接看到下载的链接，形如：https://download-installer.cdn.mozilla.net/pub/firefox/nightly/latest-mozilla-central-l10n/firefox-59.0a1.zh-CN.linux-x86_64.tar.bz2 。 那么之后就只需要替换版本号就可以了。但是也存在一个问题，就是如果版本号写死了，那么之后的升级操作通过执行脚本就显得很困难，而且最多只能保持在某一版本号这短暂的生命周期内。因此结合以前学习archlinux的PKGBUILD编写时某贴吧大佬的提示，将版本号全部使用 <strong>$pkgver</strong> 代替。根据bash的语法。此变量的声明应该在头部进行而且使用$声明的变量应该是有前部程序输出的。但是毕竟本人能力有限还不能够写出能直接被识别的变量名称（毕竟web地址特殊字符不少）。</br>
 因此，思路是首先编写版本号文件pkgver.txt，在这个文件中输入版本号，借由cat命令执行输出并对之后变量的引用进行输入。
 因此,整个过程简化为：</p>
-<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;">
+<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;">
 <table style="border-spacing:0;padding:0;margin:0;border:0;"><tr><td style="vertical-align:top;padding:0;margin:0;border:0;">
-<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
 </span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">2
 </span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">3
 </span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">4
 </span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">5
 </span></code></pre></td>
 <td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
-<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-gdscript3" data-lang="gdscript3"><span style="display:flex;"><span>cd <span style="color:#666">/</span>opt
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-gdscript3" data-lang="gdscript3"><span style="display:flex;"><span>cd <span style="color:#666">/</span>opt
 </span></span><span style="display:flex;"><span>_pkgver<span style="color:#666">=$</span>(cat pkgver<span style="color:#666">.</span>txt)
 </span></span><span style="display:flex;"><span>wget https:<span style="color:#666">//</span>download<span style="color:#666">-</span>installer<span style="color:#666">.</span>cdn<span style="color:#666">.</span>mozilla<span style="color:#666">.</span>net<span style="color:#666">/</span>pub<span style="color:#666">/</span>firefox<span style="color:#666">/</span>nightly<span style="color:#666">/</span>latest<span style="color:#666">-</span>mozilla<span style="color:#666">-</span>central<span style="color:#666">-</span>l10n<span style="color:#666">/</span>firefox<span style="color:#666">-$</span>_pkgver<span style="color:#666">.</span><span style="color:#666">0</span>a1<span style="color:#666">.</span>zh<span style="color:#666">-</span>CN<span style="color:#666">.</span>linux<span style="color:#666">-</span>x86_64<span style="color:#666">.</span>tar<span style="color:#666">.</span>bz2
 </span></span><span style="display:flex;"><span>tar <span style="color:#666">-</span>xvf firefox<span style="color:#666">-$</span>_pkgver<span style="color:#666">.</span><span style="color:#666">0</span>a1<span style="color:#666">.</span>zh<span style="color:#666">-</span>CN<span style="color:#666">.</span>linux<span style="color:#666">-</span>x86_64<span style="color:#666">.</span>tar<span style="color:#666">.</span>bz2 <span style="color:#080;font-style:italic">#解压时会自动覆盖</span>
@@ -289,9 +289,9 @@ Mozilla会在你进行下载的时候对系统进行判断，Linux下载后会�
 </div>
 </div><h3 id="权限判断模块">权限判断模块</h3>
 <p>上面我们讲了升级的基本操作：下载包，解压，删除。但是我们需要注意一点，我们在执行脚本时身份不是root，这样会容易造成麻烦。因此需要添加一个简单的身份验证模块,整个过程借由if语句:</p>
-<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;">
+<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;">
 <table style="border-spacing:0;padding:0;margin:0;border:0;"><tr><td style="vertical-align:top;padding:0;margin:0;border:0;">
-<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
 </span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">2
 </span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">3
 </span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">4
@@ -301,7 +301,7 @@ Mozilla会在你进行下载的时候对系统进行判断，Linux下载后会�
 </span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">8
 </span></code></pre></td>
 <td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
-<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-gdscript3" data-lang="gdscript3"><span style="display:flex;"><span><span style="color:#a2f;font-weight:bold">if</span> [[ <span style="color:#666">$</span>EUID <span style="color:#666">-</span>eq <span style="color:#666">0</span> ]]
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-gdscript3" data-lang="gdscript3"><span style="display:flex;"><span><span style="color:#a2f;font-weight:bold">if</span> [[ <span style="color:#666">$</span>EUID <span style="color:#666">-</span>eq <span style="color:#666">0</span> ]]
 </span></span><span style="display:flex;"><span>then    cd <span style="color:#666">/</span>opt
 </span></span><span style="display:flex;"><span>    _pkgver<span style="color:#666">=$</span>(cat pkgver<span style="color:#666">.</span>txt)
 </span></span><span style="display:flex;"><span>    wget https:<span style="color:#666">//</span>download<span style="color:#666">-</span>installer<span style="color:#666">.</span>cdn<span style="color:#666">.</span>mozilla<span style="color:#666">.</span>net<span style="color:#666">/</span>pub<span style="color:#666">/</span>firefox<span style="color:#666">/</span>nightly<span style="color:#666">/</span>latest<span style="color:#666">-</span>mozilla<span style="color:#666">-</span>central<span style="color:#666">-</span>l10n<span style="color:#666">/</span>firefox<span style="color:#666">-$</span>_pkgver<span style="color:#666">.</span><span style="color:#666">0</span>a1<span style="color:#666">.</span>zh<span style="color:#666">-</span>CN<span style="color:#666">.</span>linux<span style="color:#666">-</span>x86_64<span style="color:#666">.</span>tar<span style="color:#666">.</span>bz2
@@ -322,40 +322,40 @@ Mozilla会在你进行下载的时候对系统进行判断，Linux下载后会�
 </ul>
 <p>那么可以利用以下代码：
 首先定义一个_link来存放链接</p>
-<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;">
+<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;">
 <table style="border-spacing:0;padding:0;margin:0;border:0;"><tr><td style="vertical-align:top;padding:0;margin:0;border:0;">
-<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
 </span></code></pre></td>
 <td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
-<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-gdscript3" data-lang="gdscript3"><span style="display:flex;"><span>_link<span style="color:#666">=</span>https:<span style="color:#666">//</span>download<span style="color:#666">-</span>installer<span style="color:#666">.</span>cdn<span style="color:#666">.</span>mozilla<span style="color:#666">.</span>net<span style="color:#666">/</span>pub<span style="color:#666">/</span>firefox<span style="color:#666">/</span>nightly<span style="color:#666">/</span>latest<span style="color:#666">-</span>mozilla<span style="color:#666">-</span>central<span style="color:#666">-</span>l10n<span style="color:#666">/</span>firefox<span style="color:#666">-$</span>_pkgver<span style="color:#666">.</span><span style="color:#666">0</span>a1<span style="color:#666">.</span>zh<span style="color:#666">-</span>CN<span style="color:#666">.</span>linux<span style="color:#666">-</span>x86_64<span style="color:#666">.</span>tar<span style="color:#666">.</span>bz2
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-gdscript3" data-lang="gdscript3"><span style="display:flex;"><span>_link<span style="color:#666">=</span>https:<span style="color:#666">//</span>download<span style="color:#666">-</span>installer<span style="color:#666">.</span>cdn<span style="color:#666">.</span>mozilla<span style="color:#666">.</span>net<span style="color:#666">/</span>pub<span style="color:#666">/</span>firefox<span style="color:#666">/</span>nightly<span style="color:#666">/</span>latest<span style="color:#666">-</span>mozilla<span style="color:#666">-</span>central<span style="color:#666">-</span>l10n<span style="color:#666">/</span>firefox<span style="color:#666">-$</span>_pkgver<span style="color:#666">.</span><span style="color:#666">0</span>a1<span style="color:#666">.</span>zh<span style="color:#666">-</span>CN<span style="color:#666">.</span>linux<span style="color:#666">-</span>x86_64<span style="color:#666">.</span>tar<span style="color:#666">.</span>bz2
 </span></span></code></pre></td></tr></table>
 </div>
 </div><p>然后使用curl来获取http_code</p>
-<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;">
+<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;">
 <table style="border-spacing:0;padding:0;margin:0;border:0;"><tr><td style="vertical-align:top;padding:0;margin:0;border:0;">
-<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
 </span></code></pre></td>
 <td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
-<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-fallback" data-lang="fallback"><span style="display:flex;"><span>curl -I -s --connect-timeout 5 $_link -w %{http_code}
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-fallback" data-lang="fallback"><span style="display:flex;"><span>curl -I -s --connect-timeout 5 $_link -w %{http_code}
 </span></span></code></pre></td></tr></table>
 </div>
 </div><p>此时应该可以正常获取到网页或者该文件信息了。
 使用管道：</p>
-<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;">
+<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;">
 <table style="border-spacing:0;padding:0;margin:0;border:0;"><tr><td style="vertical-align:top;padding:0;margin:0;border:0;">
-<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
 </span></code></pre></td>
 <td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
-<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-fallback" data-lang="fallback"><span style="display:flex;"><span>curl -I -s --connect-timeout 5 $_link -w %{http_code}
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-fallback" data-lang="fallback"><span style="display:flex;"><span>curl -I -s --connect-timeout 5 $_link -w %{http_code}
 </span></span></code></pre></td></tr></table>
 </div>
 </div><p>定义到新的变量：</p>
-<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;">
+<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;">
 <table style="border-spacing:0;padding:0;margin:0;border:0;"><tr><td style="vertical-align:top;padding:0;margin:0;border:0;">
-<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
 </span></code></pre></td>
 <td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
-<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-fallback" data-lang="fallback"><span style="display:flex;"><span>$_httpcode=(curl -I -s --connect-timeout 5 $_link -w %{http_code})
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-fallback" data-lang="fallback"><span style="display:flex;"><span>$_httpcode=(curl -I -s --connect-timeout 5 $_link -w %{http_code})
 </span></span></code></pre></td></tr></table>
 </div>
 </div><h2 id="夜间定时检测任务添加">夜间定时检测任务添加</h2>
@@ -519,6 +519,12 @@ Mozilla会在你进行下载的时候对系统进行判断，Linux下载后会�
             </li>
         
             <li class="category-list__item">
+                <a class="category-list__link" href="https://blog.weearc.top/categories/opensuse/">
+                    OpenSUSE
+                </a>
+            </li>
+        
+            <li class="category-list__item">
                 <a class="category-list__link" href="https://blog.weearc.top/categories/php/">
                     Php
                 </a>
@@ -673,6 +679,8 @@ Mozilla会在你进行下载的时候对系统进行判断，Linux下载后会�
         
             <a href="https://blog.weearc.top/tags/minecraft/">minecraft</a>
         
+            <a href="https://blog.weearc.top/tags/opensuse/">opensuse</a>
+        
             <a href="https://blog.weearc.top/tags/pandoc/">pandoc</a>
         
             <a href="https://blog.weearc.top/tags/php/">php</a>
@@ -728,6 +736,8 @@ Mozilla会在你进行下载的时候对系统进行判断，Linux下载后会�
             <a href="https://blog.weearc.top/tags/%E7%94%B5%E9%87%8F%E7%84%A6%E8%99%91/">电量焦虑</a>
         
             <a href="https://blog.weearc.top/tags/%E7%9F%A5%E4%B9%8E/">知乎</a>
+        
+            <a href="https://blog.weearc.top/tags/%E7%B3%BB%E7%BB%9F%E5%8D%87%E7%BA%A7/">系统升级</a>
         
             <a href="https://blog.weearc.top/tags/%E7%B3%BB%E7%BB%9F%E5%A4%87%E4%BB%BD/">系统备份</a>
         

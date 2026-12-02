@@ -5,13 +5,22 @@
         <link>https://blog.weearc.top/tags/linux/</link>
         <description>Recent content in Linux on weearc 的个人博客</description>
         <language>zh</language>
-        <lastBuildDate>Mon, 02 Aug 2021 18:29:31 +0000</lastBuildDate>
+        <lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0800</lastBuildDate>
             <atom:link href="https://blog.weearc.top/tags/linux/index.xml" rel="self" type="application/rss+xml" />
+            
+            <item>
+                <title>捡起来老将 openSUSE Tumbleweed 滚滚系统先</title>
+                <link>https://blog.weearc.top/posts/3287824328/</link>
+                <pubDate>Thu, 03 Dec 2026 00:00:00 +0800</pubDate>
+                <guid>https://blog.weearc.top/posts/3287824328/</guid>
+                <description>其实已经有相当长的一段时间没有使用 Linux 作为日常系统，主要是因为读研之后不得不长期生活在 Windows 下，各种仪器的软件不说，处理数据的一众软件在 Linux 下也没有什么特别好的替代品。然后我的 openSUSE Tumbleweed 就这么被晾了差不多八个月。</description>
+            </item>
+            
             
             <item>
                 <title>解决 Fish 不认 history 的问题</title>
                 <link>https://blog.weearc.top/posts/53128/</link>
-                <pubDate>Mon, 02 Aug 2021 18:29:31 +0000</pubDate>
+                <pubDate>Mon, 02 Aug 2021 18:29:31 +0800</pubDate>
                 <guid>https://blog.weearc.top/posts/53128/</guid>
                 <description>谁能想到用着用着就故障了呢...</description>
             </item>
@@ -20,7 +29,7 @@
             <item>
                 <title>archlinux安装配置(3)</title>
                 <link>https://blog.weearc.top/posts/12422/</link>
-                <pubDate>Mon, 08 Jul 2019 23:22:05 +0000</pubDate>
+                <pubDate>Mon, 08 Jul 2019 23:22:05 +0800</pubDate>
                 <guid>https://blog.weearc.top/posts/12422/</guid>
                 <description>距离第一篇博文时隔快两年的更新。由于本次配置文件有问题，KDE直接罢工。修补无果于是决定重装。</description>
             </item>
@@ -29,7 +38,7 @@
             <item>
                 <title>新年折腾记---从Manjaro迁移到Arch</title>
                 <link>https://blog.weearc.top/posts/30549/</link>
-                <pubDate>Wed, 06 Feb 2019 17:48:04 +0000</pubDate>
+                <pubDate>Wed, 06 Feb 2019 17:48:04 +0800</pubDate>
                 <guid>https://blog.weearc.top/posts/30549/</guid>
                 <description>新的一年，热爱折腾的我当然是从折腾开始新的一年了&amp;hellip;.</description>
             </item>
@@ -38,7 +47,7 @@
             <item>
                 <title>编译安装gcc6.1</title>
                 <link>https://blog.weearc.top/posts/51180/</link>
-                <pubDate>Wed, 23 Jan 2019 18:12:53 +0000</pubDate>
+                <pubDate>Wed, 23 Jan 2019 18:12:53 +0800</pubDate>
                 <guid>https://blog.weearc.top/posts/51180/</guid>
                 <description>俗话说得好，一回生二回熟，但是时间长了也怕忘。离开了Gentoo那么久也懒得手动编译，但是偶尔也要复习一下为好。</description>
             </item>
@@ -47,7 +56,7 @@
             <item>
                 <title>Firefox每夜构建食用指南</title>
                 <link>https://blog.weearc.top/posts/55829/</link>
-                <pubDate>Sat, 25 Aug 2018 16:04:16 +0000</pubDate>
+                <pubDate>Sat, 25 Aug 2018 16:04:16 +0800</pubDate>
                 <guid>https://blog.weearc.top/posts/55829/</guid>
                 <description>可能和你想的不大一样，这是个不算完善的方法，但保证好用。</description>
             </item>
@@ -56,7 +65,7 @@
             <item>
                 <title>archlinux安装配置(2)</title>
                 <link>https://blog.weearc.top/posts/60769/</link>
-                <pubDate>Mon, 02 Jul 2018 21:21:49 +0000</pubDate>
+                <pubDate>Mon, 02 Jul 2018 21:21:49 +0800</pubDate>
                 <guid>https://blog.weearc.top/posts/60769/</guid>
                 <description>上一次我们配置了基础系统，这一次我们需要进行进一步的配置以使这个系统能够进行日称使用，至少来讲，不能出大问题。我们在上次的安装中已经结束了基础环境的配置。但是仍然需要后续的一些准备。</description>
             </item>
@@ -65,7 +74,7 @@
             <item>
                 <title>manjaro下生存报告</title>
                 <link>https://blog.weearc.top/posts/35108/</link>
-                <pubDate>Sun, 11 Feb 2018 00:24:29 +0000</pubDate>
+                <pubDate>Sun, 11 Feb 2018 00:24:29 +0800</pubDate>
                 <guid>https://blog.weearc.top/posts/35108/</guid>
                 <description>今天写这个不为别的，就为了现在在linux内核操作系统下生存暂时成功而进行记录。&#xA;&lt;h3 id=&#34;前言&#34;&gt;前言&lt;/h3&gt;&#xA;说实话，现在用linux也快６年了，也算是对各个系统的特性有所熟悉了。但是，根本称不上是所谓大佬什么的。毕竟，虽然也能写一些脚本啥的，也算是会编程啥的，但是和一下子会好几门语言的其他人相比，我还是太弱了。很喜欢开源社区的氛围，有时候却不知道要做些什么好，没法维护一些项目就</description>
             </item>
@@ -74,7 +83,7 @@
             <item>
                 <title>archlinux安装配置(1)</title>
                 <link>https://blog.weearc.top/posts/7521/</link>
-                <pubDate>Sat, 12 Aug 2017 22:10:50 +0000</pubDate>
+                <pubDate>Sat, 12 Aug 2017 22:10:50 +0800</pubDate>
                 <guid>https://blog.weearc.top/posts/7521/</guid>
                 <description>&lt;h1 id=&#34;安装之前&#34;&gt;安装之前&lt;/h1&gt;&#xA;请确认：&#xA;&lt;blockquote&gt;&#xA;1.你安装arch Linux的目的是什么。是学习Linux吗？是为了装酷，还是寻求刺激？&lt;/br&gt;&#xA;2.你将安装它到哪里？是你正在使用的电脑上，是一个即将淘汰的旧电脑上，亦或是虚拟机中？&lt;/br&gt;&#xA;&lt;/blockquote&gt;</description>
             </item>

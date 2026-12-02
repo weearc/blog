@@ -5,13 +5,22 @@
         <link>https://blog.weearc.top/tags/hugo/</link>
         <description>Recent content in Hugo on weearc 的个人博客</description>
         <language>zh</language>
-        <lastBuildDate>Thu, 15 Feb 2024 00:00:00 +0000</lastBuildDate>
+        <lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0800</lastBuildDate>
             <atom:link href="https://blog.weearc.top/tags/hugo/index.xml" rel="self" type="application/rss+xml" />
+            
+            <item>
+                <title>捡起来老将 openSUSE Tumbleweed 滚滚系统先</title>
+                <link>https://blog.weearc.top/posts/3287824328/</link>
+                <pubDate>Thu, 03 Dec 2026 00:00:00 +0800</pubDate>
+                <guid>https://blog.weearc.top/posts/3287824328/</guid>
+                <description>其实已经有相当长的一段时间没有使用 Linux 作为日常系统，主要是因为读研之后不得不长期生活在 Windows 下，各种仪器的软件不说，处理数据的一众软件在 Linux 下也没有什么特别好的替代品。然后我的 openSUSE Tumbleweed 就这么被晾了差不多八个月。</description>
+            </item>
+            
             
             <item>
                 <title>定制hugo主题模板</title>
                 <link>https://blog.weearc.top/posts/469339652/</link>
-                <pubDate>Thu, 15 Feb 2024 00:00:00 +0000</pubDate>
+                <pubDate>Thu, 15 Feb 2024 00:00:00 +0800</pubDate>
                 <guid>https://blog.weearc.top/posts/469339652/</guid>
                 <description>还是hugo,但是不是同一个风味（还没写完）</description>
             </item>
@@ -20,7 +29,7 @@
             <item>
                 <title>测试页</title>
                 <link>https://blog.weearc.top/posts/2197/</link>
-                <pubDate>Tue, 13 Feb 2024 00:00:00 +0000</pubDate>
+                <pubDate>Tue, 13 Feb 2024 00:00:00 +0800</pubDate>
                 <guid>https://blog.weearc.top/posts/2197/</guid>
                 <description>测试用</description>
             </item>

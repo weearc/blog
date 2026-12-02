@@ -5,13 +5,13 @@
         <link>https://blog.weearc.top/tags/%E6%A8%A1%E7%89%88/</link>
         <description>Recent content in 模版 on weearc 的个人博客</description>
         <language>zh</language>
-        <lastBuildDate>Fri, 19 Feb 2021 17:17:28 +0000</lastBuildDate>
+        <lastBuildDate>Fri, 19 Feb 2021 17:17:28 +0800</lastBuildDate>
             <atom:link href="https://blog.weearc.top/tags/%E6%A8%A1%E7%89%88/index.xml" rel="self" type="application/rss+xml" />
             
             <item>
                 <title>hexo 主题模板改造记录 2</title>
                 <link>https://blog.weearc.top/posts/60875/</link>
-                <pubDate>Fri, 19 Feb 2021 17:17:28 +0000</pubDate>
+                <pubDate>Fri, 19 Feb 2021 17:17:28 +0800</pubDate>
                 <guid>https://blog.weearc.top/posts/60875/</guid>
                 <description>本来应该早几天写出来发出来的，但是那几天撸了个脚本，结果要写的也增加了啊...早知道能成为第一个工具轮子这么久就早点把博客完善了。</description>
             </item>
@@ -20,7 +20,7 @@
             <item>
                 <title>hexo主题模版改造记录</title>
                 <link>https://blog.weearc.top/posts/31380/</link>
-                <pubDate>Mon, 05 Aug 2019 23:37:27 +0000</pubDate>
+                <pubDate>Mon, 05 Aug 2019 23:37:27 +0800</pubDate>
                 <guid>https://blog.weearc.top/posts/31380/</guid>
                 <description>有时候就是心血来潮才想搞一些好玩的，假期一旦懒下来人就待完了。</description>
             </item>

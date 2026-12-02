@@ -44,7 +44,7 @@
 
 
   
-  <link rel="stylesheet" href="https://blog.weearc.top/css/main.min.f4b139ea0473315386cc02147624acf636e0bf2f8e158b9117b34dc6561b5186.css" integrity="sha256-9LE56gRzMVOGzAIUdiSs9jbgvy&#43;OFYuRF7NNxlYbUYY=" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://blog.weearc.top/css/main.min.22e99381b35172b0c2742be0fae03ea297a6485aff71e823e83319d0920bb91e.css" integrity="sha256-IumTgbNRcrDCdCvg&#43;uA&#43;opemSFr/cegj6DMZ0JILuR4=" crossorigin="anonymous">
 
       <script src="/js/main.0874042423dd9ab200782a566d5ddf54fc16fddb704d4ce32538df91d51151f5.js" integrity="sha256-CHQEJCPdmrIAeCpWbV3fVPwW/dtwTUzjJTjfkdURUfU=" crossorigin="anonymous" defer></script>
 
@@ -106,7 +106,7 @@
       
       
       
-      <span datetime="2021-10-14T10:43:50&#43;00:00">Oct. 14, 2021</span>
+      <span datetime="2021-10-14T10:43:50&#43;08:00">Oct. 14, 2021</span>
       <span class="post-time">
         <span class="post-meta-item-text"> | </span>
         <span class="post-meta-item-icon">
@@ -146,21 +146,21 @@
 <h2 id="思路">思路</h2>
 <p>一般来讲我可能会选用 Python 来实现更换 MAC 这个操作，但是受限于路由器本身，使用 Shell 脚本可能是更加经济实惠的选择。</p>
 <p>初步思路是从 <code>/dev/urandom</code> 抓取随机数，取 <code>md5sum</code> 获取 16 进制格式然后再切分插入符号。类似如下形式：</p>
-<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;">
+<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;">
 <table style="border-spacing:0;padding:0;margin:0;border:0;"><tr><td style="vertical-align:top;padding:0;margin:0;border:0;">
-<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
 </span></code></pre></td>
 <td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
-<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span><span style="color:#a2f">echo</span> <span style="color:#b44">`</span>dd <span style="color:#a2f;font-weight:bold">if</span><span style="color:#666">=</span>/dev/urandom <span style="color:#b8860b">bs</span><span style="color:#666">=</span><span style="color:#666">1</span> <span style="color:#b8860b">count</span><span style="color:#666">=</span><span style="color:#666">32</span> 2&gt;/dev/null | md5sum | cut -b 1-12 | sed <span style="color:#b44">&#39;s/\(..\)/\1:/g; s/.$//&#39;</span><span style="color:#b44">`</span>
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span><span style="color:#a2f">echo</span> <span style="color:#b44">`</span>dd <span style="color:#a2f;font-weight:bold">if</span><span style="color:#666">=</span>/dev/urandom <span style="color:#b8860b">bs</span><span style="color:#666">=</span><span style="color:#666">1</span> <span style="color:#b8860b">count</span><span style="color:#666">=</span><span style="color:#666">32</span> 2&gt;/dev/null | md5sum | cut -b 1-12 | sed <span style="color:#b44">&#39;s/\(..\)/\1:/g; s/.$//&#39;</span><span style="color:#b44">`</span>
 </span></span></code></pre></td></tr></table>
 </div>
-</div><div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;">
+</div><div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;">
 <table style="border-spacing:0;padding:0;margin:0;border:0;"><tr><td style="vertical-align:top;padding:0;margin:0;border:0;">
-<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
 </span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">2
 </span></code></pre></td>
 <td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
-<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span><span style="color:#080;font-style:italic"># result</span>
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span><span style="color:#080;font-style:italic"># result</span>
 </span></span><span style="display:flex;"><span><span style="color:#b44">&#39;21:29:25:69:ec:ad&#39;</span>
 </span></span></code></pre></td></tr></table>
 </div>
@@ -169,9 +169,9 @@
 <p>如果第一个八位字节的 LSB 为 0，则它是单播地址。如果第一个八位字节的第二个 LSB 是 1，则它是本地生成的 MAC 地址。</p>
 </blockquote>
 <p>对应关系如下：</p>
-<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;">
+<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;">
 <table style="border-spacing:0;padding:0;margin:0;border:0;"><tr><td style="vertical-align:top;padding:0;margin:0;border:0;">
-<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f"> 1
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f"> 1
 </span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f"> 2
 </span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f"> 3
 </span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f"> 4
@@ -189,7 +189,7 @@
 </span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">16
 </span></code></pre></td>
 <td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
-<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-fallback" data-lang="fallback"><span style="display:flex;"><span>0x0     0000
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-fallback" data-lang="fallback"><span style="display:flex;"><span>0x0     0000
 </span></span><span style="display:flex;"><span>0x1     0001
 </span></span><span style="display:flex;"><span>0x2     0010
 </span></span><span style="display:flex;"><span>0x3     0011
@@ -209,12 +209,12 @@
 </div>
 </div><h2 id="解决方案">解决方案</h2>
 <p>因此最直接且最简单的解决方案就是直接针对不合法的地址，也就是所谓<code>奇数</code>进行替换，比如下面这个例子：</p>
-<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;">
+<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;">
 <table style="border-spacing:0;padding:0;margin:0;border:0;"><tr><td style="vertical-align:top;padding:0;margin:0;border:0;">
-<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
 </span></code></pre></td>
 <td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
-<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span><span style="color:#a2f">echo</span> <span style="color:#b44">`</span>dd <span style="color:#a2f;font-weight:bold">if</span><span style="color:#666">=</span>/dev/urandom <span style="color:#b8860b">bs</span><span style="color:#666">=</span><span style="color:#666">1</span> <span style="color:#b8860b">count</span><span style="color:#666">=</span><span style="color:#666">32</span> 2&gt;/dev/null | md5sum | cut -b 1-12 | sed <span style="color:#b44">&#39;s/\(..\)/\1:/g; s/.$//&#39;</span>|sed <span style="color:#b44">&#39;s/^\(.\)[13579bdf]/\10/&#39;</span><span style="color:#b44">`</span>
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span><span style="color:#a2f">echo</span> <span style="color:#b44">`</span>dd <span style="color:#a2f;font-weight:bold">if</span><span style="color:#666">=</span>/dev/urandom <span style="color:#b8860b">bs</span><span style="color:#666">=</span><span style="color:#666">1</span> <span style="color:#b8860b">count</span><span style="color:#666">=</span><span style="color:#666">32</span> 2&gt;/dev/null | md5sum | cut -b 1-12 | sed <span style="color:#b44">&#39;s/\(..\)/\1:/g; s/.$//&#39;</span>|sed <span style="color:#b44">&#39;s/^\(.\)[13579bdf]/\10/&#39;</span><span style="color:#b44">`</span>
 </span></span></code></pre></td></tr></table>
 </div>
 </div><p>直接简单粗暴的将不合法的地址全部替换为0。简单省事。不过也存在一个问题，也就是一定程度上减少了随机性。这个时候最佳处理方法大概还是通过<code>awk</code> 来实现。</p>
@@ -359,6 +359,12 @@
             <li class="category-list__item">
                 <a class="category-list__link" href="https://blog.weearc.top/categories/minecraft/">
                     Minecraft
+                </a>
+            </li>
+        
+            <li class="category-list__item">
+                <a class="category-list__link" href="https://blog.weearc.top/categories/opensuse/">
+                    OpenSUSE
                 </a>
             </li>
         
@@ -517,6 +523,8 @@
         
             <a href="https://blog.weearc.top/tags/minecraft/">minecraft</a>
         
+            <a href="https://blog.weearc.top/tags/opensuse/">opensuse</a>
+        
             <a href="https://blog.weearc.top/tags/pandoc/">pandoc</a>
         
             <a href="https://blog.weearc.top/tags/php/">php</a>
@@ -572,6 +580,8 @@
             <a href="https://blog.weearc.top/tags/%E7%94%B5%E9%87%8F%E7%84%A6%E8%99%91/">电量焦虑</a>
         
             <a href="https://blog.weearc.top/tags/%E7%9F%A5%E4%B9%8E/">知乎</a>
+        
+            <a href="https://blog.weearc.top/tags/%E7%B3%BB%E7%BB%9F%E5%8D%87%E7%BA%A7/">系统升级</a>
         
             <a href="https://blog.weearc.top/tags/%E7%B3%BB%E7%BB%9F%E5%A4%87%E4%BB%BD/">系统备份</a>
         

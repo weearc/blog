@@ -44,7 +44,7 @@
 
 
   
-  <link rel="stylesheet" href="https://blog.weearc.top/css/main.min.f4b139ea0473315386cc02147624acf636e0bf2f8e158b9117b34dc6561b5186.css" integrity="sha256-9LE56gRzMVOGzAIUdiSs9jbgvy&#43;OFYuRF7NNxlYbUYY=" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://blog.weearc.top/css/main.min.22e99381b35172b0c2742be0fae03ea297a6485aff71e823e83319d0920bb91e.css" integrity="sha256-IumTgbNRcrDCdCvg&#43;uA&#43;opemSFr/cegj6DMZ0JILuR4=" crossorigin="anonymous">
 
       <script src="/js/main.0874042423dd9ab200782a566d5ddf54fc16fddb704d4ce32538df91d51151f5.js" integrity="sha256-CHQEJCPdmrIAeCpWbV3fVPwW/dtwTUzjJTjfkdURUfU=" crossorigin="anonymous" defer></script>
 
@@ -106,7 +106,7 @@
       
       
       
-      <span datetime="2021-02-19T17:17:28&#43;00:00">Feb. 19, 2021</span>
+      <span datetime="2021-02-19T17:17:28&#43;08:00">Feb. 19, 2021</span>
       <span class="post-time">
         <span class="post-meta-item-text"> | </span>
         <span class="post-meta-item-icon">
@@ -148,9 +148,9 @@
 <p><img loading="lazy" src="https://blog-1256749229.cos.eu-frankfurt.myqcloud.com/2021.02.20/2021-02-19_20-30.png" alt="代码框部分"  />
 </p>
 <p>如图我们基本可以看到实际上应该一个 highlight 下面俩子节点一个 <code>code</code> 一个 <code>gutter</code> ，这样的话其实如果按照上面链接内文章操作的话是在这段的顶部套一个 DIV 然后插入按钮什么的进去，但是这样似乎对我的这个模板来说不是很友好，所以最后我会选择插入这么个玩意儿：</p>
-<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;">
+<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;">
 <table style="border-spacing:0;padding:0;margin:0;border:0;"><tr><td style="vertical-align:top;padding:0;margin:0;border:0;">
-<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
 </span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">2
 </span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">3
 </span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">4
@@ -159,7 +159,7 @@
 </span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">7
 </span></code></pre></td>
 <td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
-<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-html" data-lang="html"><span style="display:flex;"><span>    &lt;<span style="color:#008000;font-weight:bold">div</span> <span style="color:#b44">id</span><span style="color:#666">=</span><span style="color:#b44">&#34;codeblock-titlebar&#34;</span>&gt;
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-html" data-lang="html"><span style="display:flex;"><span>    &lt;<span style="color:#008000;font-weight:bold">div</span> <span style="color:#b44">id</span><span style="color:#666">=</span><span style="color:#b44">&#34;codeblock-titlebar&#34;</span>&gt;
 </span></span><span style="display:flex;"><span>        &lt;<span style="color:#008000;font-weight:bold">span</span> <span style="color:#b44">id</span><span style="color:#666">=</span><span style="color:#b44">&#34;lang-title&#34;</span> <span style="color:#b44">style</span><span style="color:#666">=</span><span style="color:#b44">&#34;font-size: 5px&#34;</span>&gt;&lt;/<span style="color:#008000;font-weight:bold">span</span>&gt;
 </span></span><span style="display:flex;"><span>        &lt;<span style="color:#008000;font-weight:bold">button</span> <span style="color:#b44">class</span><span style="color:#666">=</span><span style="color:#b44">&#34;codecopy-btn tooltipped tooltipped-sw&#34;</span> <span style="color:#b44">aria-label</span><span style="color:#666">=</span><span style="color:#b44">&#34;Copy to clipboard&#34;</span>&gt;
 </span></span><span style="display:flex;"><span>            &lt;<span style="color:#008000;font-weight:bold">span</span> <span style="color:#b44">class</span><span style="color:#666">=</span><span style="color:#b44">&#34;fa fa-copy&#34;</span> <span style="color:#b44">aria-hidden</span><span style="color:#666">=</span><span style="color:#b44">&#34;true&#34;</span>&gt;&lt;/<span style="color:#008000;font-weight:bold">span</span>&gt;
@@ -171,9 +171,9 @@
 </div><p>这样就好多了，也不需要担心顶层按钮后面放不了东西背景空一块出来。</p>
 <h1 id="操作">操作</h1>
 <p>但是其实只要观察过就会知道，整个代码框的部分全部是动态的，也就是说我们无法根据元素进行定位，只能使用 hexo 给定的父级对象操作，然后针对每个对象都如此操作才能在每个代码框中都插入按钮。因此代码如下：</p>
-<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;">
+<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;">
 <table style="border-spacing:0;padding:0;margin:0;border:0;"><tr><td style="vertical-align:top;padding:0;margin:0;border:0;">
-<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f"> 1
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f"> 1
 </span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f"> 2
 </span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f"> 3
 </span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f"> 4
@@ -196,7 +196,7 @@
 </span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">21
 </span></code></pre></td>
 <td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
-<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-js" data-lang="js"><span style="display:flex;"><span>    <span style="color:#a2f;font-weight:bold">var</span> snippets <span style="color:#666">=</span> <span style="color:#a2f">document</span>.querySelectorAll(<span style="color:#b44">&#39;figure.highlight&#39;</span>);
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-js" data-lang="js"><span style="display:flex;"><span>    <span style="color:#a2f;font-weight:bold">var</span> snippets <span style="color:#666">=</span> <span style="color:#a2f">document</span>.querySelectorAll(<span style="color:#b44">&#39;figure.highlight&#39;</span>);
 </span></span><span style="display:flex;"><span>    <span style="color:#a2f;font-weight:bold">var</span> htmlCopyButton <span style="color:#666">=</span> <span style="color:#b44">`
 </span></span></span><span style="display:flex;"><span><span style="color:#b44">    &lt;div id=&#34;codeblock-titlebar&#34;&gt;
 </span></span></span><span style="display:flex;"><span><span style="color:#b44">        &lt;span id=&#34;lang-title&#34; style=&#34;font-size: 5px&#34;&gt;&lt;/span&gt;
@@ -223,18 +223,18 @@
 <h2 id="复制按钮定位">复制按钮定位</h2>
 <p>根据 clipboard.js 的文档，直接调用后复制的内容是所调用的标签下的内容，但是我们的按钮的话直接调用会不起任何作用的，还是得找个合适的节点，我们可以在查看一下 <code>td</code>标签的那一行：</p>
 <p>我们需要的部分是：</p>
-<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;">
+<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;">
 <table style="border-spacing:0;padding:0;margin:0;border:0;"><tr><td style="vertical-align:top;padding:0;margin:0;border:0;">
-<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
 </span></code></pre></td>
 <td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
-<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-html" data-lang="html"><span style="display:flex;"><span>&lt;<span style="color:#008000;font-weight:bold">td</span> <span style="color:#b44">class</span><span style="">&#34;</span><span style="color:#b44">code</span><span style="">&#34;</span>&gt;...&lt;/<span style="color:#008000;font-weight:bold">td</span>&gt;
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-html" data-lang="html"><span style="display:flex;"><span>&lt;<span style="color:#008000;font-weight:bold">td</span> <span style="color:#b44">class</span><span style="">&#34;</span><span style="color:#b44">code</span><span style="">&#34;</span>&gt;...&lt;/<span style="color:#008000;font-weight:bold">td</span>&gt;
 </span></span></code></pre></td></tr></table>
 </div>
 </div><p>上面一堆操作以后目前的结构是:</p>
-<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;">
+<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;">
 <table style="border-spacing:0;padding:0;margin:0;border:0;"><tr><td style="vertical-align:top;padding:0;margin:0;border:0;">
-<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f"> 1
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f"> 1
 </span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f"> 2
 </span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f"> 3
 </span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f"> 4
@@ -252,7 +252,7 @@
 </span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">16
 </span></code></pre></td>
 <td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
-<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-html" data-lang="html"><span style="display:flex;"><span>&lt;<span style="color:#008000;font-weight:bold">div</span> <span style="color:#b44">class</span><span style="color:#666">=</span><span style="color:#b44">&#34;code-highlight&#34;</span>&gt;
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-html" data-lang="html"><span style="display:flex;"><span>&lt;<span style="color:#008000;font-weight:bold">div</span> <span style="color:#b44">class</span><span style="color:#666">=</span><span style="color:#b44">&#34;code-highlight&#34;</span>&gt;
 </span></span><span style="display:flex;"><span>    &lt;<span style="color:#008000;font-weight:bold">div</span> <span style="color:#b44">id</span><span style="color:#666">=</span><span style="color:#b44">&#34;codeblock-titlebar&#34;</span>&gt;
 </span></span><span style="display:flex;"><span>    	&lt;<span style="color:#008000;font-weight:bold">span</span>&gt;...&lt;/<span style="color:#008000;font-weight:bold">span</span>&gt;
 </span></span><span style="display:flex;"><span>        &lt;<span style="color:#008000;font-weight:bold">button</span>&gt;...&lt;/<span style="color:#008000;font-weight:bold">button</span>&gt;
@@ -271,9 +271,9 @@
 </span></span></code></pre></td></tr></table>
 </div>
 </div><p>这就其实比较尴尬，大概顺序是我们的按钮的父级的下一个节点的子节点的子节点的子节点的第二个节点才是我们需要的内容（看着就绕），但是实际上确实没有好的处理办法（处理的越简洁速度越慢，详情请见廖雪峰的博客）。所以我们还是老老实实的写吧：</p>
-<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;">
+<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;">
 <table style="border-spacing:0;padding:0;margin:0;border:0;"><tr><td style="vertical-align:top;padding:0;margin:0;border:0;">
-<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
 </span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">2
 </span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">3
 </span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">4
@@ -282,19 +282,19 @@
 </span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">7
 </span></code></pre></td>
 <td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
-<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#a2f;font-weight:bold">var</span> clipboard <span style="color:#666">=</span> <span style="color:#a2f;font-weight:bold">new</span> ClipboardJS(<span style="color:#b44">&#39;.codecopy-btn&#39;</span>, {
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-javascript" data-lang="javascript"><span style="display:flex;"><span><span style="color:#a2f;font-weight:bold">var</span> clipboard <span style="color:#666">=</span> <span style="color:#a2f;font-weight:bold">new</span> ClipboardJS(<span style="color:#b44">&#39;.codecopy-btn&#39;</span>, {
 </span></span><span style="display:flex;"><span>        target<span style="color:#666">:</span> <span style="color:#a2f;font-weight:bold">function</span>(trigger) {
 </span></span><span style="display:flex;"><span>            <span style="color:#a2f;font-weight:bold">var</span> copytext <span style="color:#666">=</span> trigger.nextSibling.parentElement.nextElementSibling.querySelector(<span style="color:#b44">&#39;.code&#39;</span>);
 </span></span><span style="display:flex;"><span>            <span style="color:#a2f;font-weight:bold">return</span> copytext;
 </span></span><span style="display:flex;"><span>            <span style="color:#080;font-style:italic">// console.log(copytext);
-</span></span></span><span style="display:flex;"><span><span style="color:#080;font-style:italic"></span>        }
+</span></span></span><span style="display:flex;"><span>        }
 </span></span><span style="display:flex;"><span>    });
 </span></span></code></pre></td></tr></table>
 </div>
 </div><p>最后倒是投机取巧的直接找 <code>.code</code> 解决掉，不过速度也不差，就那样吧。关于 <code>CSS</code> 的部分倒是没有什么好说的，直接上代码：</p>
-<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;">
+<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;">
 <table style="border-spacing:0;padding:0;margin:0;border:0;"><tr><td style="vertical-align:top;padding:0;margin:0;border:0;">
-<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">  1
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">  1
 </span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">  2
 </span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">  3
 </span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">  4
@@ -439,15 +439,15 @@
 </span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">143
 </span></code></pre></td>
 <td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
-<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-scss" data-lang="scss"><span style="display:flex;"><span><span style="color:#080;font-style:italic">//@import &#34;fontawsome-all.min.css&#34;;
-</span></span></span><span style="display:flex;"><span><span style="color:#080;font-style:italic"></span>
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-scss" data-lang="scss"><span style="display:flex;"><span><span style="color:#080;font-style:italic">//@import &#34;fontawsome-all.min.css&#34;;
+</span></span></span><span style="display:flex;"><span>
 </span></span><span style="display:flex;"><span><span style="color:#080;font-style:italic">// ref: https://github.com/primer/primer/blob/master/modules/primer-tooltips/lib/tooltips.scss
-</span></span></span><span style="display:flex;"><span><span style="color:#080;font-style:italic"></span><span style="color:#00f">.tooltipped</span> {
+</span></span></span><span style="display:flex;"><span><span style="color:#00f">.tooltipped</span> {
 </span></span><span style="display:flex;"><span>  <span style="color:#b44">position</span><span style="color:#666">:</span> <span style="color:#999;font-weight:bold">relative</span>;
 </span></span><span style="display:flex;"><span>}
 </span></span><span style="display:flex;"><span>
 </span></span><span style="display:flex;"><span><span style="color:#080;font-style:italic">// This is the tooltip bubble
-</span></span></span><span style="display:flex;"><span><span style="color:#080;font-style:italic"></span><span style="color:#00f">.tooltipped</span><span style="color:#a2f">::after</span> {
+</span></span></span><span style="display:flex;"><span><span style="color:#00f">.tooltipped</span><span style="color:#a2f">::after</span> {
 </span></span><span style="display:flex;"><span>  <span style="color:#b44">position</span><span style="color:#666">:</span> <span style="color:#999;font-weight:bold">absolute</span>;
 </span></span><span style="display:flex;"><span>  <span style="color:#b44">z-index</span><span style="color:#666">:</span> <span style="color:#666">1000000</span>;
 </span></span><span style="display:flex;"><span>  <span style="color:#b44">display</span><span style="color:#666">:</span> <span style="color:#999;font-weight:bold">none</span>;
@@ -469,7 +469,7 @@
 </span></span><span style="display:flex;"><span>}
 </span></span><span style="display:flex;"><span>
 </span></span><span style="display:flex;"><span><span style="color:#080;font-style:italic">// This is the tooltip arrow
-</span></span></span><span style="display:flex;"><span><span style="color:#080;font-style:italic"></span><span style="color:#00f">.tooltipped</span><span style="color:#a2f">::before</span> {
+</span></span></span><span style="display:flex;"><span><span style="color:#00f">.tooltipped</span><span style="color:#a2f">::before</span> {
 </span></span><span style="display:flex;"><span>  <span style="color:#b44">position</span><span style="color:#666">:</span> <span style="color:#999;font-weight:bold">absolute</span>;
 </span></span><span style="display:flex;"><span>  <span style="color:#b44">z-index</span><span style="color:#666">:</span> <span style="color:#666">1000001</span>;
 </span></span><span style="display:flex;"><span>  <span style="color:#b44">display</span><span style="color:#666">:</span> <span style="color:#999;font-weight:bold">none</span>;
@@ -483,7 +483,7 @@
 </span></span><span style="display:flex;"><span>}
 </span></span><span style="display:flex;"><span>
 </span></span><span style="display:flex;"><span><span style="color:#080;font-style:italic">// delay animation for tooltip
-</span></span></span><span style="display:flex;"><span><span style="color:#080;font-style:italic"></span><span style="color:#a2f;font-weight:bold">@keyframes</span> <span style="color:#008000;font-weight:bold">tooltip-appear</span> {
+</span></span></span><span style="display:flex;"><span><span style="color:#a2f;font-weight:bold">@keyframes</span> <span style="color:#008000;font-weight:bold">tooltip-appear</span> {
 </span></span><span style="display:flex;"><span>  <span style="color:#008000;font-weight:bold">from</span> {
 </span></span><span style="display:flex;"><span>    <span style="color:#b44">opacity</span><span style="color:#666">:</span> <span style="color:#666">0</span>;
 </span></span><span style="display:flex;"><span>  }
@@ -494,7 +494,7 @@
 </span></span><span style="display:flex;"><span>}
 </span></span><span style="display:flex;"><span>
 </span></span><span style="display:flex;"><span><span style="color:#080;font-style:italic">// This will indicate when we&#39;ll activate the tooltip
-</span></span></span><span style="display:flex;"><span><span style="color:#080;font-style:italic"></span><span style="color:#00f">.tooltipped</span><span style="color:#a2f">:hover</span><span style="color:#666">,</span>
+</span></span></span><span style="display:flex;"><span><span style="color:#00f">.tooltipped</span><span style="color:#a2f">:hover</span><span style="color:#666">,</span>
 </span></span><span style="display:flex;"><span><span style="color:#00f">.tooltipped</span><span style="color:#a2f">:active</span><span style="color:#666">,</span>
 </span></span><span style="display:flex;"><span><span style="color:#00f">.tooltipped</span><span style="color:#a2f">:focus</span> {
 </span></span><span style="display:flex;"><span>  <span style="color:#b44">&amp;</span><span style="color:#666">::</span>before<span style="color:#666">,</span>
@@ -509,7 +509,7 @@
 </span></span><span style="display:flex;"><span>}
 </span></span><span style="display:flex;"><span>
 </span></span><span style="display:flex;"><span><span style="color:#080;font-style:italic">// Tooltipped south
-</span></span></span><span style="display:flex;"><span><span style="color:#080;font-style:italic"></span><span style="color:#00f">.tooltipped-s</span><span style="color:#666">,</span>
+</span></span></span><span style="display:flex;"><span><span style="color:#00f">.tooltipped-s</span><span style="color:#666">,</span>
 </span></span><span style="display:flex;"><span><span style="color:#00f">.tooltipped-sw</span> {
 </span></span><span style="display:flex;"><span>  <span style="color:#a2f;font-weight:bold">&amp;</span><span style="color:#a2f">::after</span> {
 </span></span><span style="display:flex;"><span>    <span style="color:#b44">top</span><span style="color:#666">:</span> <span style="color:#666">100</span><span style="color:#0b0;font-weight:bold">%</span>;
@@ -531,7 +531,7 @@
 </span></span><span style="display:flex;"><span>}
 </span></span><span style="display:flex;"><span>
 </span></span><span style="display:flex;"><span><span style="color:#080;font-style:italic">// Move the tooltip body to the center of the object.
-</span></span></span><span style="display:flex;"><span><span style="color:#080;font-style:italic"></span><span style="color:#00f">.tooltipped-s</span><span style="color:#a2f">::after</span> {
+</span></span></span><span style="display:flex;"><span><span style="color:#00f">.tooltipped-s</span><span style="color:#a2f">::after</span> {
 </span></span><span style="display:flex;"><span>  <span style="color:#b44">transform</span><span style="color:#666">:</span> <span style="color:#00a000">translateX</span>(<span style="color:#666">50</span><span style="color:#0b0;font-weight:bold">%</span>);
 </span></span><span style="display:flex;"><span>}
 </span></span><span style="display:flex;"><span>
@@ -738,6 +738,12 @@
             </li>
         
             <li class="category-list__item">
+                <a class="category-list__link" href="https://blog.weearc.top/categories/opensuse/">
+                    OpenSUSE
+                </a>
+            </li>
+        
+            <li class="category-list__item">
                 <a class="category-list__link" href="https://blog.weearc.top/categories/php/">
                     Php
                 </a>
@@ -892,6 +898,8 @@
         
             <a href="https://blog.weearc.top/tags/minecraft/">minecraft</a>
         
+            <a href="https://blog.weearc.top/tags/opensuse/">opensuse</a>
+        
             <a href="https://blog.weearc.top/tags/pandoc/">pandoc</a>
         
             <a href="https://blog.weearc.top/tags/php/">php</a>
@@ -947,6 +955,8 @@
             <a href="https://blog.weearc.top/tags/%E7%94%B5%E9%87%8F%E7%84%A6%E8%99%91/">电量焦虑</a>
         
             <a href="https://blog.weearc.top/tags/%E7%9F%A5%E4%B9%8E/">知乎</a>
+        
+            <a href="https://blog.weearc.top/tags/%E7%B3%BB%E7%BB%9F%E5%8D%87%E7%BA%A7/">系统升级</a>
         
             <a href="https://blog.weearc.top/tags/%E7%B3%BB%E7%BB%9F%E5%A4%87%E4%BB%BD/">系统备份</a>
         

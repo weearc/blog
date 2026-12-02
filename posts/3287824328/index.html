@@ -1,0 +1,1386 @@
+<!DOCTYPE html>
+<html lang="zh" dir="ltr">
+<head>
+  
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="format-detection" content="telephone=no">
+<meta name="google-site-verification" content="alQM1UuXbvXlVZiBJFDOVusGSakBpQYyv7f5x2tBGiw"><title>捡起来老将 openSUSE Tumbleweed 滚滚系统先 | weearc 的个人博客</title>
+<meta name="title" content="捡起来老将 openSUSE Tumbleweed 滚滚系统先 | weearc 的个人博客"><meta name="description" content="其实已经有相当长的一段时间没有使用 Linux 作为日常系统，主要是因为读研之后不得不长期生活在 Windows 下，各种仪器的软件不说，处理数据的一众软件在 Linux 下也没有什么特别好的替代品。然后我的 openSUSE Tumbleweed 就这么被晾了差不多八个月。">
+<meta name="description" content="其实已经有相当长的一段时间没有使用 Linux 作为日常系统，主要是因为读研之后不得不长期生活在 Windows 下，各种仪器的软件不说，处理数据的一众软件在 Linux 下也没有什么特别好的替代品。然后我的 openSUSE Tumbleweed 就这么被晾了差不多八个月。"><meta name="keywords" content="Linux, openSUSE, 系统升级, Hugo"><link rel="canonical" href="https://blog.weearc.top/posts/3287824328/">
+
+<meta property="og:title" content="捡起来老将 openSUSE Tumbleweed 滚滚系统先 | weearc 的个人博客">
+<meta property="og:description" content="其实已经有相当长的一段时间没有使用 Linux 作为日常系统，主要是因为读研之后不得不长期生活在 Windows 下，各种仪器的软件不说，处理数据的一众软件在 Linux 下也没有什么特别好的替代品。然后我的 openSUSE Tumbleweed 就这么被晾了差不多八个月。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://blog.weearc.top/posts/3287824328/"><meta property="og:image" content="https://blog.weearc.top/image/bg.jpg"><meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="捡起来老将 openSUSE Tumbleweed 滚滚系统先 | weearc 的个人博客">
+<meta name="twitter:description" content="其实已经有相当长的一段时间没有使用 Linux 作为日常系统，主要是因为读研之后不得不长期生活在 Windows 下，各种仪器的软件不说，处理数据的一众软件在 Linux 下也没有什么特别好的替代品。然后我的 openSUSE Tumbleweed 就这么被晾了差不多八个月。">
+
+<script src="/js/lib/jquery-3.7.1.min.fc9a93dd241f6b045cbff0481cf4e1901becd0e12fb45166a8f17f95823f0b1a.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" defer></script>
+
+
+
+<script src="/js/lib/fuse.e3621b53cb77b4ec306dec41ed95511e6dd80d17fae5a04f3e346d214b9f8f92.js" integrity="sha256-42IbU8t3tOwwbexB7ZVRHm3YDRf65aBPPjRtIUufj5I=" defer></script>
+
+
+
+<link href="/css/lib/pure-min.01757dff5e174cd963090a7bbb79f4d95222600202abca1c5e4735d6bbcc952c.css" integrity="sha256-AXV9/14XTNljCQp7u3n02VIiYAICq8ocXkc11rvMlSw=" rel="stylesheet">
+
+
+
+<link href="/css/lib/grids-responsive-min.e980b19ca1e76eb125e894643fa43503b966933d2184df8b7d57de32c29ab441.css" integrity="sha256-6YCxnKHnbrEl6JRkP6Q1A7lmkz0hhN&#43;LfVfeMsKatEE=" rel="stylesheet">
+
+
+
+<link href="/css/lib/font-awesome.min.799aeb25cc0373fdee0e1b1db7ad6c2f6a0e058dfadaa3379689f583213190bd.css" integrity="sha256-eZrrJcwDc/3uDhsdt61sL2oOBY362qM3lon1gyExkL0=" rel="stylesheet">
+
+
+
+
+
+
+
+
+  
+  <link rel="stylesheet" href="https://blog.weearc.top/css/main.min.22e99381b35172b0c2742be0fae03ea297a6485aff71e823e83319d0920bb91e.css" integrity="sha256-IumTgbNRcrDCdCvg&#43;uA&#43;opemSFr/cegj6DMZ0JILuR4=" crossorigin="anonymous">
+
+      <script src="/js/main.0874042423dd9ab200782a566d5ddf54fc16fddb704d4ce32538df91d51151f5.js" integrity="sha256-CHQEJCPdmrIAeCpWbV3fVPwW/dtwTUzjJTjfkdURUfU=" crossorigin="anonymous" defer></script>
+
+
+
+
+
+</head>
+
+<script async src="//www.googletagmanager.com/gtag/js?id=G-NV3NVYB38C"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-NV3NVYB38C');
+</script>
+<body>
+  <div class="body__container">
+    <div id="header">
+      <div class="site__name" >
+    <a id="logo" href="/.">weearc 的个人博客</a>
+    <p class="description">相离相惜莫相忘，且行且歌且珍惜</p>
+</div>
+<div id="nav-menu">
+    
+    
+    
+        <a href="https://blog.weearc.top/" title="首页">
+           <i class="fa fa-home">首页</i>
+        </a>
+        <a href="https://blog.weearc.top/archives/" title="归档">
+           <i class="fa fa-archive">归档</i>
+        </a>
+        <a href="https://blog.weearc.top/repo/" title="软件源">
+           <i class="fa fa-code-fork">软件源</i>
+        </a>
+        <a href="https://blog.weearc.top/frlink/" title="友链">
+           <i class="fa fa-link">友链</i>
+        </a>
+        <a href="https://blog.weearc.top/about/" title="关于">
+           <i class="fa fa-user">关于</i>
+        </a>
+        <a href="https://blog.weearc.top/index.xml" title="订阅">
+           <i class="fa fa-rss">订阅</i>
+        </a>
+</div>
+
+
+    </div>
+    <div class="pure-g" id="layout">
+      <div class="pure-u-1  pure-u-md-3-4 ">
+        <div class="content__container">
+          
+  <div class="post">
+    <h1 class="post-title">捡起来老将 openSUSE Tumbleweed 滚滚系统先</h1>
+    
+    <div class="post-meta">
+      
+      
+      
+      <span datetime="2026-12-03T00:00:00&#43;08:00">Dec. 03, 2026</span>
+      <span class="post-time">
+        <span class="post-meta-item-text"> | </span>
+        <span class="post-meta-item-icon">
+          <i class="fa fa-keyboard-o"></i>
+          <span class="post-count">6432</span>
+          <span class="post-meta-item-text"> 字</span>
+        </span>
+      </span>
+    </div>
+    
+    
+    <a class="disqus-comment-count" href="./#vcomments">
+      <span class="valine-comment-count" data-path="/posts/3287824328/"></span>
+      <span> 条评论</span>
+    </a>
+    
+    
+    <div class="clear">
+      
+        <div class="toc-article" id="toc">
+          <div class="toc-title">文章目录</div>
+          <nav id="TableOfContents">
+  <ul>
+    <li><a href="#时隔八个月的滚动更新">时隔八个月的滚动更新</a></li>
+    <li><a href="#怎么还有一个">怎么还有一个</a></li>
+    <li><a href="#开始担心自己还能不能开机">开始担心自己还能不能开机</a></li>
+    <li><a href="#我-x11-怎么似了">我 X11 怎么似了？</a></li>
+    <li><a href="#怎么还有一千多个包">怎么还有一千多个包&hellip;</a></li>
+    <li><a href="#写个博客怎么也能给自己找麻烦">写个博客怎么也能给自己找麻烦</a></li>
+    <li><a href="#一点碎碎念">一点碎碎念</a></li>
+    <li><a href="#不对我截图软件呢">不对！我截图软件呢？</a></li>
+  </ul>
+</nav>
+        </div>
+      
+    </div>
+    
+    <div class="post-content">
+      <p>其实已经有相当长的一段时间没有使用 Linux 作为日常系统，主要是因为读研之后不得不长期生活在 Windows 下，各种仪器的软件不说，处理数据的一众软件在 Linux 下也没有什么特别好的替代品。然后我的 openSUSE Tumbleweed 就这么被晾了差不多八个月。</p>
+<p>最近又开始有了折腾 Linux 的想法，甚至为了折腾 Gentoo 又买了一台机器。想着总归手头还有块2TB的闲置仓库盘，留着总归是浪费先来 openSUSE 下给它分区收拾干净，顺便看看这八个月的时间 Linux 桌面又发生了些什么变化————</p>
+<p>然后我就体会到了什么叫做八个月不更新滚动发行版就是个火药桶。</p>
+<h2 id="时隔八个月的滚动更新">时隔八个月的滚动更新</h2>
+<p>其实在执行 <code>zypper dup</code> 之前我大概就能意识到这次更新的包数量不会少，但是看到 3911 个包的时候还是有点绷不住的。不过总归都是 rpm 包，又不用从源码构建，下载下来安装就是了，能有多大问题呢————</p>
+<p>然后在第 36 个包的时候：</p>
+<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;">
+<table style="border-spacing:0;padding:0;margin:0;border:0;"><tr><td style="vertical-align:top;padding:0;margin:0;border:0;">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">2
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">3
+</span></code></pre></td>
+<td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>error: Key 35a2f86e29b700a4 (openSUSE Project Signing Key &lt;opensuse@opensuse.org&gt;) expired on 2026-06-19 22:03:14
+</span></span><span style="display:flex;"><span>package AdobeICCProfiles-2.0-157.20.noarch does not verify:
+</span></span><span style="display:flex;"><span>Header V3 RSA/SHA512 Signature, key ID 29b700a4: NOTTRUSTED
+</span></span></code></pre></td></tr></table>
+</div>
+</div><p>好嘛，密钥过期了。其实这种问题以前在 Arch 上也遇到过，长时间不更新导致 keyring 里的密钥过期，正常的思路当然是先更新一下 keyring 再接着更新系统。那放在 openSUSE 上大概也是类似的：</p>
+<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;">
+<table style="border-spacing:0;padding:0;margin:0;border:0;"><tr><td style="vertical-align:top;padding:0;margin:0;border:0;">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
+</span></code></pre></td>
+<td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>sudo zypper in openSUSE-build-key
+</span></span></code></pre></td></tr></table>
+</div>
+</div><p>但是给 <code>openSUSE-build-key</code> 签名的密钥也是过期的那个密钥。然后想着是不是 rpm 自己有什么问题，尝试更新 rpm，结果 rpm 自己也没法通过签名校验。属于是想要更新密钥就得先更新密钥了。</p>
+<p>查了一下发现这个问题在今年六月份就已经有人遇到了，参见 openSUSE Forums 上的这篇帖子：<a href="https://forums.opensuse.org/t/zypper-dup-fails-since-a-few-days-due-to-expired-key-signing-file/194583">Zypper dup fails since a few days due to expired key signing file</a>。</p>
+<p>其实原有的密钥已经被续期到了 2030 年 5 月 27 日，fingerprint 并没有变化，只不过本地仍然在使用旧的公钥。那么直接从仓库拿一份续期后的公钥就是了：</p>
+<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;">
+<table style="border-spacing:0;padding:0;margin:0;border:0;"><tr><td style="vertical-align:top;padding:0;margin:0;border:0;">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">2
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">3
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">4
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">5
+</span></code></pre></td>
+<td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>curl -fL <span style="color:#b62;font-weight:bold">\
+</span></span></span><span style="display:flex;"><span>  https://cdn.opensuse.org/tumbleweed/repo/oss/gpg-pubkey-29b700a4-6a17fa38.asc <span style="color:#b62;font-weight:bold">\
+</span></span></span><span style="display:flex;"><span>  -o /tmp/opensuse-key.asc
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>gpg --show-keys --fingerprint /tmp/opensuse-key.asc
+</span></span></code></pre></td></tr></table>
+</div>
+</div><p>公钥的 fingerprint 如下：</p>
+<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;">
+<table style="border-spacing:0;padding:0;margin:0;border:0;"><tr><td style="vertical-align:top;padding:0;margin:0;border:0;">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
+</span></code></pre></td>
+<td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>AD48 5664 E901 B867 051A B15F 35A2 F86E 29B7 00A4
+</span></span></code></pre></td></tr></table>
+</div>
+</div><p>处理掉原来过期的公钥，然后导入续期后的公钥：</p>
+<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;">
+<table style="border-spacing:0;padding:0;margin:0;border:0;"><tr><td style="vertical-align:top;padding:0;margin:0;border:0;">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">2
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">3
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">4
+</span></code></pre></td>
+<td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>rpm -qa <span style="color:#b44">&#39;gpg-pubkey*&#39;</span> | grep 29b700a4
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>sudo rpm -e gpg-pubkey-29b700a4-62b07e22
+</span></span><span style="display:flex;"><span>sudo rpm --import /tmp/opensuse-key.asc
+</span></span></code></pre></td></tr></table>
+</div>
+</div><blockquote>
+<p>这里的 <code>gpg-pubkey</code> 包名是旧版本 rpm 下的表示方式，也可以通过 <code>rpmkeys --list</code> 查看实际存在的公钥。</p>
+</blockquote>
+<p>然后重新刷新仓库，接着 <code>dup</code>。</p>
+<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;">
+<table style="border-spacing:0;padding:0;margin:0;border:0;"><tr><td style="vertical-align:top;padding:0;margin:0;border:0;">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">2
+</span></code></pre></td>
+<td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>sudo zypper ref -f
+</span></span><span style="display:flex;"><span>sudo zypper dup
+</span></span></code></pre></td></tr></table>
+</div>
+</div><p>本来以为这就算是解决了。</p>
+<h2 id="怎么还有一个">怎么还有一个</h2>
+<p>滚到一千多个包的时候，熟悉的东西又出现了：</p>
+<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;">
+<table style="border-spacing:0;padding:0;margin:0;border:0;"><tr><td style="vertical-align:top;padding:0;margin:0;border:0;">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
+</span></code></pre></td>
+<td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>error: Key 45a1d0671abd1afb (PackMan Project (signing key) &lt;packman@links2linux.de&gt;) expired on 2026-09-04 04:20:39
+</span></span></code></pre></td></tr></table>
+</div>
+</div><p>只不过这次是 Packman 的密钥。 Packman 算是我在 openSUSE 下<del>比较</del>非常依赖的一个第三方仓库，很多涉及到多媒体编解码的东西我都直接使用的 Packman 的包。之前甚至还专门给 Packman 配置了几个不同的镜像以备不时之需。</p>
+<p>既然刚刚已经解决过一次类似的问题了，这个大概也没什么好说的，删掉原来的公钥再刷新一下仓库就是了。</p>
+<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;">
+<table style="border-spacing:0;padding:0;margin:0;border:0;"><tr><td style="vertical-align:top;padding:0;margin:0;border:0;">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
+</span></code></pre></td>
+<td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>sudo zypper ref -f packman
+</span></span></code></pre></td></tr></table>
+</div>
+</div><p>然后发现重新拿到的公钥还是过期的那个。换了个镜像拿了一遍公钥，导入，还是过期的。清理掉仓库的 metadata，重新刷新，还是过期的。甚至直接使用 <code>rpm -Kv</code> 检查一下安装失败的 rpm 包：</p>
+<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;">
+<table style="border-spacing:0;padding:0;margin:0;border:0;"><tr><td style="vertical-align:top;padding:0;margin:0;border:0;">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">2
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">3
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">4
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">5
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">6
+</span></code></pre></td>
+<td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>头 V4 RSA/SHA1 Signature, 密钥 ID 1abd1afb: NOTTRUSTED
+</span></span><span style="display:flex;"><span>头 SHA256 摘要: OK
+</span></span><span style="display:flex;"><span>头 SHA1 摘要: OK
+</span></span><span style="display:flex;"><span>负载 SHA256 摘要: OK
+</span></span><span style="display:flex;"><span>V4 RSA/SHA1 Signature, 密钥 ID 1abd1afb: NOTTRUSTED
+</span></span><span style="display:flex;"><span>MD5 摘要: OK
+</span></span></code></pre></td></tr></table>
+</div>
+</div><p>包本身的摘要校验没什么问题，还是卡在了签名校验上。有关这个问题参考了以下几个地方：</p>
+<ul>
+<li><a href="https://forums.opensuse.org/t/packman-repository-gpg-key-outdated/196511">Packman repository GPG key outdated</a></li>
+<li><a href="https://www.mail-archive.com/packman%40links2linux.de/msg13714.html">Packman Mailing List - Expired RPM signing keys</a></li>
+<li><a href="https://www.mail-archive.com/packman%40links2linux.de/msg13760.html">Packman Mailing List - error: signing key expired on 2026-09-03</a></li>
+</ul>
+<p>最后解决问题的方式反而是从 Slowroll 的 Packman Essentials 仓库拿一份公钥：</p>
+<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;">
+<table style="border-spacing:0;padding:0;margin:0;border:0;"><tr><td style="vertical-align:top;padding:0;margin:0;border:0;">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">2
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">3
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">4
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">5
+</span></code></pre></td>
+<td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>curl -fL <span style="color:#b62;font-weight:bold">\
+</span></span></span><span style="display:flex;"><span>  https://ftp.gwdg.de/pub/linux/misc/packman/suse/openSUSE_Slowroll/Essentials/repodata/repomd.xml.key <span style="color:#b62;font-weight:bold">\
+</span></span></span><span style="display:flex;"><span>  -o /tmp/packman-new.key
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>gpg --show-keys --fingerprint /tmp/packman-new.key
+</span></span></code></pre></td></tr></table>
+</div>
+</div><p>对应的 fingerprint：</p>
+<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;">
+<table style="border-spacing:0;padding:0;margin:0;border:0;"><tr><td style="vertical-align:top;padding:0;margin:0;border:0;">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
+</span></code></pre></td>
+<td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>F887 5B88 0D51 8B6B 8C53 0D13 45A1 D067 1ABD 1AFB
+</span></span></code></pre></td></tr></table>
+</div>
+</div><p>这里仅仅是借用了 Slowroll 仓库中的公钥，并没有把 Slowroll 的仓库添加到 Tumbleweed 上。</p>
+<p>另外在尝试删除原有公钥的时候，发现 <code>rpm -e</code> 告诉我对应的 <code>gpg-pubkey</code> 包压根没有安装，但是进行签名校验的时候又确实能找到这个过期的密钥。</p>
+<p>那就直接使用 <code>rpmkeys</code> 来处理算了：</p>
+<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;">
+<table style="border-spacing:0;padding:0;margin:0;border:0;"><tr><td style="vertical-align:top;padding:0;margin:0;border:0;">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">2
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">3
+</span></code></pre></td>
+<td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>sudo rpmkeys --list
+</span></span><span style="display:flex;"><span>sudo rpmkeys --delete 1abd1afb
+</span></span><span style="display:flex;"><span>sudo rpmkeys --import /tmp/packman-new.key
+</span></span></code></pre></td></tr></table>
+</div>
+</div><p>有关 <code>rpmkeys</code> 的使用可以参考 <a href="https://rpm.org/docs/4.20.x/man/rpmkeys.8">RPM 4.20 的 rpmkeys manpage</a>。</p>
+<p>重新检查之前安装失败的 rpm 包：</p>
+<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;">
+<table style="border-spacing:0;padding:0;margin:0;border:0;"><tr><td style="vertical-align:top;padding:0;margin:0;border:0;">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
+</span></code></pre></td>
+<td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>rpm -Kv /var/cache/zypp/packages/packman/Extra/x86_64/Mesa-libva-26.2.8-1699.2.pm.2.x86_64.rpm
+</span></span></code></pre></td></tr></table>
+</div>
+</div><p>总算是过了。为了避免重新刷新仓库之后又拿到过期的公钥，暂且直接使用已有的仓库缓存接着更新：</p>
+<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;">
+<table style="border-spacing:0;padding:0;margin:0;border:0;"><tr><td style="vertical-align:top;padding:0;margin:0;border:0;">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
+</span></code></pre></td>
+<td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>sudo zypper --no-refresh dup
+</span></span></code></pre></td></tr></table>
+</div>
+</div><p>与此同时，由于前面已经安装了一部分新的包，我的 flatpak 也已经没法正常运行了：</p>
+<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;">
+<table style="border-spacing:0;padding:0;margin:0;border:0;"><tr><td style="vertical-align:top;padding:0;margin:0;border:0;">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">2
+</span></code></pre></td>
+<td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>flatpak: error while loading shared libraries:
+</span></span><span style="display:flex;"><span>libstemmer.so.0d: cannot open shared object file: No such file or directory
+</span></span></code></pre></td></tr></table>
+</div>
+</div><p>甚至终端里时不时就会蹦出来这么一句。姑且不管它了，等系统完整更新完了再说。</p>
+<h2 id="开始担心自己还能不能开机">开始担心自己还能不能开机</h2>
+<p>其实我一直很喜欢 openSUSE 对于 NVIDIA 驱动的处理方式，包括内核的多版本管理什么的。</p>
+<p>相比于以前在 Arch 上使用不同的内核需要考虑对应的 NVIDIA 驱动包或者 DKMS，openSUSE 上有 KMP（Kernel Module Package）以及一众安装脚本处理相关的东西，在大多数时候我其实并不需要额外操心。</p>
+<p>但是这次滚着滚着就出现了一大堆如下的东西：</p>
+<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;">
+<table style="border-spacing:0;padding:0;margin:0;border:0;"><tr><td style="vertical-align:top;padding:0;margin:0;border:0;">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">2
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">3
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">4
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">5
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">6
+</span></code></pre></td>
+<td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>dracut-install: Failed to find module &#39;nvidia&#39;
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>depmod: ERROR: fstatat(5, nvidia-drm.ko): No such file or directory
+</span></span><span style="display:flex;"><span>depmod: ERROR: fstatat(5, nvidia-modeset.ko): No such file or directory
+</span></span><span style="display:flex;"><span>depmod: ERROR: fstatat(5, nvidia-uvm.ko): No such file or directory
+</span></span><span style="display:flex;"><span>depmod: ERROR: fstatat(5, nvidia.ko): No such file or directory
+</span></span></code></pre></td></tr></table>
+</div>
+</div><p>除此之外还有 NVIDIA KMP 的 scriptlet 执行失败的警告。</p>
+<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;">
+<table style="border-spacing:0;padding:0;margin:0;border:0;"><tr><td style="vertical-align:top;padding:0;margin:0;border:0;">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
+</span></code></pre></td>
+<td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>warning: %triggerin(nvidia-driver-G06-kmp-default-580.142_k6.19.11_1-49.1.x86_64) scriptlet failed, exit status 1
+</span></span></code></pre></td></tr></table>
+</div>
+</div><p>dracut 在生成 initramfs 的时候没法找到对应的 NVIDIA module，这个可就不太有意思了。虽然 NVIDIA 的 module 没了不代表我没法启动系统，但是我这台机器上可是只有一张 NVIDIA 的显卡，到时候能不能进桌面就不好说。然后我想着等更新完重新 generate 一遍 initramfs 大概就好了：</p>
+<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;">
+<table style="border-spacing:0;padding:0;margin:0;border:0;"><tr><td style="vertical-align:top;padding:0;margin:0;border:0;">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
+</span></code></pre></td>
+<td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>sudo dracut --regenerate-all --force
+</span></span></code></pre></td></tr></table>
+</div>
+</div><p>结果给我来了一大片报错。这时候我才注意到自己的 <code>/usr/lib/modules/</code> 下到底有多少历史遗留的东西。</p>
+<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;">
+<table style="border-spacing:0;padding:0;margin:0;border:0;"><tr><td style="vertical-align:top;padding:0;margin:0;border:0;">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
+</span></code></pre></td>
+<td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>find /usr/lib/modules/ -iname <span style="color:#b44">&#39;nvidia*.ko*&#39;</span>
+</span></span></code></pre></td></tr></table>
+</div>
+</div><p>从 6.11 到 6.12、6.13、6.14、6.15 云云，一直到现在的 7.3。而且我之前一直是 <code>kernel-default</code> 和 <code>kernel-longterm</code> 两种内核都装着的，里面还有大量以前遗留下来的 NVIDIA module，有些目录甚至只剩下了一个 <code>nvidia-peermem.ko</code>。我到底在这个系统上积攒了多少垃圾呢？好问题，我也不知道。另外有几个版本的内核下面还有 <code>weak-updates</code> 的内容，看上去还有一些已经失效的 module 的符号链接。</p>
+<p>总之这是后面的事情，后面不光要清理包和依赖还得清理家目录下大量的不安分的 <code>dotfiles</code>， 毕竟总有应用遍地拉屎，而我现在的需求是让最新的内核能够正常启动。先给最新的内核重新生成一下 module 的依赖关系，再检查一下 module 本身：</p>
+<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;">
+<table style="border-spacing:0;padding:0;margin:0;border:0;"><tr><td style="vertical-align:top;padding:0;margin:0;border:0;">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">2
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">3
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">4
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">5
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">6
+</span></code></pre></td>
+<td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>sudo depmod -a 7.3.6-2-default
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>modinfo -k 7.3.6-2-default nvidia
+</span></span><span style="display:flex;"><span>modinfo -k 7.3.6-2-default nvidia_drm
+</span></span><span style="display:flex;"><span>modinfo -k 7.3.6-2-default nvidia_modeset
+</span></span><span style="display:flex;"><span>modinfo -k 7.3.6-2-default nvidia_uvm
+</span></span></code></pre></td></tr></table>
+</div>
+</div><p>输出中比较值得关注的内容如下：</p>
+<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;">
+<table style="border-spacing:0;padding:0;margin:0;border:0;"><tr><td style="vertical-align:top;padding:0;margin:0;border:0;">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">2
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">3
+</span></code></pre></td>
+<td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>filename: /usr/lib/modules/7.3.6-2-default/updates/nvidia.ko
+</span></span><span style="display:flex;"><span>version:  580.196.11
+</span></span><span style="display:flex;"><span>vermagic: 7.3.6-2-default SMP preempt mod_unload modversions
+</span></span></code></pre></td></tr></table>
+</div>
+</div><p>另外几个 module 的 <code>version</code> 和 <code>vermagic</code> 也是一致的，至少说明新的 module 已经被构建出来了。</p>
+<p>既然 <code>--regenerate-all</code> 有问题，那么直接指定内核版本单独生成 initramfs 就好了：</p>
+<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;">
+<table style="border-spacing:0;padding:0;margin:0;border:0;"><tr><td style="vertical-align:top;padding:0;margin:0;border:0;">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
+</span></code></pre></td>
+<td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>sudo dracut --force --kver 7.3.6-2-default
+</span></span></code></pre></td></tr></table>
+</div>
+</div><blockquote>
+<p>参见 <a href="https://man7.org/linux/man-pages/man8/dracut.8.html">dracut(8)</a>，<code>--kver</code> 可以指定需要生成 initramfs 的内核版本。</p>
+</blockquote>
+<p>这次总算是没什么问题了，然后检查一下生成的 initramfs：</p>
+<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;">
+<table style="border-spacing:0;padding:0;margin:0;border:0;"><tr><td style="vertical-align:top;padding:0;margin:0;border:0;">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">2
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">3
+</span></code></pre></td>
+<td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>ls -lh /boot/initrd-7.3.6-2-default
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>sudo lsinitrd /boot/initrd-7.3.6-2-default | grep -E <span style="color:#b44">&#39;nvidia.*\.ko&#39;</span>
+</span></span></code></pre></td></tr></table>
+</div>
+</div><p>重启了一下，熟悉的桌面回来了。</p>
+<p>本来到这里应该就可以结束这篇文章了的。</p>
+<h2 id="我-x11-怎么似了">我 X11 怎么似了？</h2>
+<p>进入桌面之后想着检查一下自己之前的快捷键，然后发现 Plasma 连全局快捷键的服务都没法正常连接了。</p>
+<p>尝试重新安装一下相关的包：</p>
+<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;">
+<table style="border-spacing:0;padding:0;margin:0;border:0;"><tr><td style="vertical-align:top;padding:0;margin:0;border:0;">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
+</span></code></pre></td>
+<td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>sudo zypper in -f kglobalacceld6 libKGlobalAccelD6-0
+</span></span></code></pre></td></tr></table>
+</div>
+</div><p>然后 zypper 告诉我新的 <code>libKGlobalAccelD6-0</code> 需要 Qt 6.12，但是如果我想更新的话，需要把下面这些东西卸载掉：</p>
+<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;">
+<table style="border-spacing:0;padding:0;margin:0;border:0;"><tr><td style="vertical-align:top;padding:0;margin:0;border:0;">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">2
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">3
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">4
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">5
+</span></code></pre></td>
+<td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>kwin6-x11
+</span></span><span style="display:flex;"><span>libkddockwidgets-qt6-3
+</span></span><span style="display:flex;"><span>libkwin-x11-6
+</span></span><span style="display:flex;"><span>kwin6-x11-lang
+</span></span><span style="display:flex;"><span>plasma6-session-x11
+</span></span></code></pre></td></tr></table>
+</div>
+</div><p>我的 X11 session 呢？</p>
+<p>查了一下才发现 Plasma 6.8 已经把 X11 session 干掉了，Plasma 6.7 是最后一个支持原生 X11 session 的版本。</p>
+<p>有关这个事情其实 KDE 去年就已经发过公告了：<a href="https://blogs.kde.org/2025/11/26/going-all-in-on-a-wayland-future/">Going all-in on a Wayland future</a>。</p>
+<p>今年六月份也已经实际移除了相关的代码，参见 <a href="https://planet.kde.org/david-edmundson-2026-06-02-ex-11-prepping-for-plasmas-last-x11-supported-release/">Ex-11: Prepping for Plasma&rsquo;s last X11 supported release</a>。</p>
+<p>其实对于 Wayland 我一直以来的态度都是能不用就不用，主要是之前有相当长的一段时间我都是在 X11 下生活的，各种自己积攒下来的配置文件、脚本以及一些奇奇怪怪的需求也都是基于 X11 的。
+更何况我还在用 NVIDIA 的卡。之前也关注过 <a href="https://github.com/X11Libre/xserver">XLibre</a> 的进展，本来还想着什么时候能找个机会试一下，结果 Plasma 先把 X11 session 给我扬了。姑且切到 Wayland 下试了一下，全局快捷键倒是正常了。</p>
+<p>至于以后是否继续使用 Wayland，或者找点别的东西替代 Plasma，目前倒也没有想好。XWayland 总归还在，之前的一众 X11 应用倒也不至于直接没法用。</p>
+<p>但是接下来发现了一个更加麻烦的问题，我的 Plasma 根本就没有完整地升级上去。</p>
+<h2 id="怎么还有一千多个包">怎么还有一千多个包&hellip;</h2>
+<p>随便找了一个 Plasma 的包看了一下：</p>
+<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;">
+<table style="border-spacing:0;padding:0;margin:0;border:0;"><tr><td style="vertical-align:top;padding:0;margin:0;border:0;">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
+</span></code></pre></td>
+<td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>zypper info plasma6-workspace-lang
+</span></span></code></pre></td></tr></table>
+</div>
+</div><p>结果如下：</p>
+<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;">
+<table style="border-spacing:0;padding:0;margin:0;border:0;"><tr><td style="vertical-align:top;padding:0;margin:0;border:0;">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">2
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">3
+</span></code></pre></td>
+<td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>版本       : 6.8.3-1.2
+</span></span><span style="display:flex;"><span>已安装     : 是
+</span></span><span style="display:flex;"><span>状态       : 过时（已安装版本 6.6.4-1.1）
+</span></span></code></pre></td></tr></table>
+</div>
+</div><p>然后顺手跑了一下 <code>zypper up</code>：</p>
+<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;">
+<table style="border-spacing:0;padding:0;margin:0;border:0;"><tr><td style="vertical-align:top;padding:0;margin:0;border:0;">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
+</span></code></pre></td>
+<td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>将不会安装以下 1311 个软件包的更新：
+</span></span></code></pre></td></tr></table>
+</div>
+</div><p>那前面滚了半天滚了个什么东西呢？?</p>
+<p>当然 Tumbleweed 正常的更新方式应该是 <code>zypper dup</code> 而不是 <code>zypper up</code>，因此再跑了一遍 <code>dup</code>，然后 zypper 给我扔了 20 个依赖问题，涉及 NVIDIA 的 32bit 库、Packman 的 ffmpeg 的各种库云云。</p>
+<p>其中有一部分问题大概是我以前添加的 CUDA 仓库导致的。</p>
+<p>之前装 CUDA Toolkit 的时候顺手添加了 NVIDIA 提供的 <code>cuda-opensuse15-x86_64</code> 仓库，但是 NVIDIA 的显卡驱动又是另外一个面向 Tumbleweed 的仓库提供的，两个仓库里有一部分用途相同的包。</p>
+<p>再考虑到 CUDA 的这个仓库本身也不是面向 Tumbleweed 的，姑且先禁用之：</p>
+<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;">
+<table style="border-spacing:0;padding:0;margin:0;border:0;"><tr><td style="vertical-align:top;padding:0;margin:0;border:0;">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
+</span></code></pre></td>
+<td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>sudo zypper mr -d cuda-opensuse15-x86_64
+</span></span></code></pre></td></tr></table>
+</div>
+</div><p>有关 Packman 的一众包，之前一般是通过指定仓库的方式进行 vendor change：</p>
+<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;">
+<table style="border-spacing:0;padding:0;margin:0;border:0;"><tr><td style="vertical-align:top;padding:0;margin:0;border:0;">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
+</span></code></pre></td>
+<td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>sudo zypper dup --from packman --allow-vendor-change
+</span></span></code></pre></td></tr></table>
+</div>
+</div><p>但是这次并不好使，甚至还有 <code>libOpenImageIO</code> 和 PipeWire 对 ffmpeg 的特定版本的符号的依赖问题：</p>
+<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;">
+<table style="border-spacing:0;padding:0;margin:0;border:0;"><tr><td style="vertical-align:top;padding:0;margin:0;border:0;">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">2
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">3
+</span></code></pre></td>
+<td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>libavcodec.so.62(LIBAVCODEC_62.28_SUSE)(64bit)
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>libavfilter.so.11(LIBAVFILTER_11.14_SUSE)(64bit)
+</span></span></code></pre></td></tr></table>
+</div>
+</div><p>于是想着把官方仓库和 Packman 一起指定进去：</p>
+<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;">
+<table style="border-spacing:0;padding:0;margin:0;border:0;"><tr><td style="vertical-align:top;padding:0;margin:0;border:0;">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">2
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">3
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">4
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">5
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">6
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">7
+</span></code></pre></td>
+<td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>sudo zypper dup <span style="color:#b62;font-weight:bold">\
+</span></span></span><span style="display:flex;"><span>  --from openSUSE-CQU-OSS <span style="color:#b62;font-weight:bold">\
+</span></span></span><span style="display:flex;"><span>  --from openSUSE-CQU-NON-OSS <span style="color:#b62;font-weight:bold">\
+</span></span></span><span style="display:flex;"><span>  --from openSUSE-CQU-UPDATE <span style="color:#b62;font-weight:bold">\
+</span></span></span><span style="display:flex;"><span>  --from packman <span style="color:#b62;font-weight:bold">\
+</span></span></span><span style="display:flex;"><span>  --allow-vendor-change <span style="color:#b62;font-weight:bold">\
+</span></span></span><span style="display:flex;"><span>  --dry-run
+</span></span></code></pre></td></tr></table>
+</div>
+</div><p>成功地将 20 个问题变成了 45 个问题。</p>
+<p>涉及的东西从 ffmpeg、Qt 一路蔓延到 Python、Ruby、Perl、GHC，甚至还有之前装的 CP2K。</p>
+<p>其实有相当一部分都是我以前折腾的时候顺手安装的东西，有些东西我自己甚至都不记得装过。</p>
+<p>既然指定仓库的方式不行，索性直接让 zypper 在所有启用的仓库中自己去处理 vendor change：</p>
+<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;">
+<table style="border-spacing:0;padding:0;margin:0;border:0;"><tr><td style="vertical-align:top;padding:0;margin:0;border:0;">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
+</span></code></pre></td>
+<td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>sudo zypper dup --allow-vendor-change --dry-run --details
+</span></span></code></pre></td></tr></table>
+</div>
+</div><p>有关这几个参数的具体行为可以参考 <a href="https://github.com/openSUSE/zypper/blob/master/doc/zypper.8.txt">zypper 的 manpage</a>。</p>
+<p><code>zypper</code> 对于软件包的 vendor 是有一定限制的，即使另外一个仓库里有一个版本更新或者优先级更高的包，也不一定会直接替换原有的包。这一点和以前使用 pacman 时的体验还是有相当大的区别的。</p>
+<p>允许 vendor change 之后得到了如下的结果：</p>
+<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;">
+<table style="border-spacing:0;padding:0;margin:0;border:0;"><tr><td style="vertical-align:top;padding:0;margin:0;border:0;">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f"> 1
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f"> 2
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f"> 3
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f"> 4
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f"> 5
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f"> 6
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f"> 7
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f"> 8
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f"> 9
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">10
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">11
+</span></code></pre></td>
+<td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>1293 个软件包待升级,
+</span></span><span style="display:flex;"><span>32 个软件包待降级,
+</span></span><span style="display:flex;"><span>120 个软件包将新装,
+</span></span><span style="display:flex;"><span>811 个软件包将移除,
+</span></span><span style="display:flex;"><span>70 个软件包将改变供应商.
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>软件包下载大小：1.43 GiB
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>软件包安装大小更改：
+</span></span><span style="display:flex;"><span>              |   5.06 GiB  待安装软件包所需空间
+</span></span><span style="display:flex;"><span>   -2.10 GiB  | - 7.16 GiB  待去除软件包将释放的空间
+</span></span></code></pre></td></tr></table>
+</div>
+</div><p>甚至还能给我省出来 2.10 GiB 的空间。</p>
+<p>大概看了一下这八百多个要删除的包，相当多都是旧版本的 Python 的包，以及各种历史遗留的动态链接库。</p>
+<p>还有一部分是 Ruby 版本迁移带来的软件包替换，以及以前的 Plasma、Qt 等相关的东西。</p>
+<p>Python 3.11 的包在删除列表里占了相当大的比例，看来我以前弄的一众 Python 环境也得抽空收拾一下了。</p>
+<p>有关 vendor change 的问题，其实我还是打算保留自己原来的仓库优先级的：</p>
+<table>
+	<thead>
+			<tr>
+					<th>Repo</th>
+					<th>Priority</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>Packman</td>
+					<td>90</td>
+			</tr>
+			<tr>
+					<td>M17N</td>
+					<td>92</td>
+			</tr>
+			<tr>
+					<td>home:weearcm</td>
+					<td>97</td>
+			</tr>
+			<tr>
+					<td>openSUSE OSS / NON-OSS / UPDATE</td>
+					<td>98</td>
+			</tr>
+			<tr>
+					<td>NVIDIA</td>
+					<td>99</td>
+			</tr>
+	</tbody>
+</table>
+<p>M17N 和自己的 OBS 仓库本来就是因为有一些特殊需求才添加的，要是优先级比官方仓库还低，那我自己打的那些包还有什么意义呢。</p>
+<p>至于 Packman，还是继续用吧。从这次求解的结果来看，主要的新版 ffmpeg 库依然来自 Packman。</p>
+<p>最后准备通过以下方式完成剩下的升级：</p>
+<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;">
+<table style="border-spacing:0;padding:0;margin:0;border:0;"><tr><td style="vertical-align:top;padding:0;margin:0;border:0;">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
+</span></code></pre></td>
+<td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>sudo zypper --no-refresh dup --allow-vendor-change
+</span></span></code></pre></td></tr></table>
+</div>
+</div><p>写到这里的时候这部分更新还没有全部完成，后面看看还有没有什么别的东西找上门来吧。</p>
+<h2 id="写个博客怎么也能给自己找麻烦">写个博客怎么也能给自己找麻烦</h2>
+<p>实际上在滚系统的过程中我就打算水一下这篇博客了，毕竟八个月不更新滚动发行版也是个挺有意思的体验。</p>
+<p>然后打开自己的博客目录，执行 <code>hugo new</code>，报错了。</p>
+<p>以前在 archetype 里使用的 <code>crypto.FNV32a</code> 已经没了。</p>
+<p>因为我的博客在从 Hexo 迁移到 Hugo 的时候保留了以前通过 hash 生成文章 URL 的习惯，所以 archetype 里面使用到了这个函数。</p>
+<p>好在只是迁移了 API，现在使用 <a href="https://gohugo.io/functions/hash/fnv32a/"><code>hash.FNV32a</code></a> 即可：</p>
+<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;">
+<table style="border-spacing:0;padding:0;margin:0;border:0;"><tr><td style="vertical-align:top;padding:0;margin:0;border:0;">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">2
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">3
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">4
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">5
+</span></code></pre></td>
+<td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-go-html-template" data-lang="go-html-template"><span style="display:flex;"><span><span style="color:#080;font-style:italic">{{/* before */}}</span>
+</span></span><span style="display:flex;"><span><span style="color:#080">{{</span><span style="color:#bbb"> </span>crypto<span style="color:#b44">.FNV32a</span><span style="color:#bbb"> </span><span style="color:#b44">.Name</span><span style="color:#bbb"> </span><span style="color:#080">}}</span>
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#080;font-style:italic">{{/* after */}}</span>
+</span></span><span style="display:flex;"><span><span style="color:#080">{{</span><span style="color:#bbb"> </span>hash<span style="color:#b44">.FNV32a</span><span style="color:#bbb"> </span><span style="color:#b44">.Name</span><span style="color:#bbb"> </span><span style="color:#080">}}</span>
+</span></span></code></pre></td></tr></table>
+</div>
+</div><p>这个倒也没什么好说的，改一下就是了。然后按照惯例启动一下 hugo server：</p>
+<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;">
+<table style="border-spacing:0;padding:0;margin:0;border:0;"><tr><td style="vertical-align:top;padding:0;margin:0;border:0;">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
+</span></code></pre></td>
+<td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>hugo server --disableFastRender
+</span></span></code></pre></td></tr></table>
+</div>
+</div><p>然后：</p>
+<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;">
+<table style="border-spacing:0;padding:0;margin:0;border:0;"><tr><td style="vertical-align:top;padding:0;margin:0;border:0;">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">2
+</span></code></pre></td>
+<td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>TOCSS-DART: failed to transform &#34;/css/main.scss&#34; (text/x-scss).
+</span></span><span style="display:flex;"><span>You need to install Dart Sass
+</span></span></code></pre></td></tr></table>
+</div>
+</div><p>不是，我 Sass 呢？</p>
+<p>查了一下 <a href="https://gohugo.io/functions/css/sass/">Hugo 的 css.Sass 文档</a>，才发现从 Hugo v0.170.0 开始已经彻底移除了内置的 LibSass，连原来 Extended 版本的划分也取消了何意味。其实当初<a href="https://blog.weearc.top/posts/2817549702/">从 Hexo 迁移到 Hugo</a>，有相当一部分原因就是我实在不想再维护那一众 nodejs 的依赖了。</p>
+<p>Hugo 一个 binary 就能解决博客的构建问题，对我而言其实是个相当有吸引力的特性。更不用说当时相比于 Hexo 动辄几分钟的渲染时间，Hugo 的渲染速度属实是给我留下了非常深刻的印象。</p>
+<p>结果现在我写个博客又得去找个额外的编译器。</p>
+<p>那就装吧。</p>
+<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;">
+<table style="border-spacing:0;padding:0;margin:0;border:0;"><tr><td style="vertical-align:top;padding:0;margin:0;border:0;">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
+</span></code></pre></td>
+<td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>sudo zypper in dart-sass
+</span></span></code></pre></td></tr></table>
+</div>
+</div><p>没有。</p>
+<p>然后确认了一下，目前我使用的 Tumbleweed 官方仓库里确实没有 Dart Sass。</p>
+<p>OBS 上倒是能找到别人打的包，比如：</p>
+<ul>
+<li><a href="https://build.opensuse.org/package/show/home:soupglasses/dart-sass">home:soupglasses/dart-sass</a></li>
+<li><a href="https://build.opensuse.org/package/show/home:itsaschoolbus/dart-sass-bin">home:itsaschoolbus/dart-sass-bin</a></li>
+</ul>
+<p>但是 Dart Sass 的打包给我的感觉属实有点跟闹着玩似的。装了之后 Hugo 能不能找到 Sass 是一回事，找到的 Sass 能不能正常提供 embedded protocol 又是一回事。</p>
+<p>尤其是 Hugo 给出来的报错是：</p>
+<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;">
+<table style="border-spacing:0;padding:0;margin:0;border:0;"><tr><td style="vertical-align:top;padding:0;margin:0;border:0;">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
+</span></code></pre></td>
+<td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>this feature is not available in your current Hugo version
+</span></span></code></pre></td></tr></table>
+</div>
+</div><p>我一开始还以为是 openSUSE 打包 Hugo 的时候少开了什么编译选项。</p>
+<p>实际上现在的 Hugo 需要的是能够提供 Embedded Sass Protocol 的 Dart Sass，而不是仅仅能在命令行下执行 Sass 编译的东西。</p>
+<p>可以直接从 <a href="https://github.com/sass/dart-sass/releases/latest">Dart Sass Releases</a> 获取官方提供的 binary 包，解压之后将完整的目录放到一个合适的地方：</p>
+<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;">
+<table style="border-spacing:0;padding:0;margin:0;border:0;"><tr><td style="vertical-align:top;padding:0;margin:0;border:0;">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
+</span></code></pre></td>
+<td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-fish" data-lang="fish"><span style="display:flex;"><span><span style="color:#00a000">tar</span> <span style="color:#b44">-xf</span> dart-sass-*-linux-x64.tar.gz <span style="color:#b44">-C</span> ~/.local/bin
+</span></span></code></pre></td></tr></table>
+</div>
+</div><p>Dart Sass 的目录里还有其他运行所需的文件，直接把 <code>sass</code> 单独拿出来扔到 <code>/usr/bin</code> 并不是一个合适的做法。有关 Dart Sass 的安装也可以参考 Hugo 官方的这篇帖子：<a href="https://discourse.gohugo.io/t/using-the-dart-sass-transpiler/41878">Using the Dart Sass transpiler</a>。</p>
+<p>然后检查一下：</p>
+<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;">
+<table style="border-spacing:0;padding:0;margin:0;border:0;"><tr><td style="vertical-align:top;padding:0;margin:0;border:0;">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">2
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">3
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">4
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">5
+</span></code></pre></td>
+<td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span><span style="color:#a2f">type</span> -a sass
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>sass --embedded --version
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>hugo env
+</span></span></code></pre></td></tr></table>
+</div>
+</div><p>正常识别到 Dart Sass 之后，<code>hugo env</code> 中应该能够看到相关的 compiler 和 protocol 的版本信息。总之又折腾了一番之后，现在 hugo server 总算是活了，我也总算是能继续写这篇文章了。</p>
+<p>另外还有一些 API 和 config 的弃用警告：</p>
+<table>
+	<thead>
+			<tr>
+					<th>Deprecated</th>
+					<th>Replacement</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td><code>languages.zh.languageName</code></td>
+					<td><code>languages.zh.label</code></td>
+			</tr>
+			<tr>
+					<td><code>.Language.LanguageCode</code></td>
+					<td><code>.Language.Locale</code></td>
+			</tr>
+			<tr>
+					<td><code>.Language.LanguageDirection</code></td>
+					<td><code>.Language.Direction</code></td>
+			</tr>
+	</tbody>
+</table>
+<p>回头什么时候有空再把自己的主题修一下吧。当初迁移到 Hugo 的时候在 Maupassant 的基础上改了相当多东西，现在看来以后还得接着维护。</p>
+<p>至于 CI/CD 上的构建环境，显然也需要考虑 Dart Sass 的问题了。</p>
+<h2 id="一点碎碎念">一点碎碎念</h2>
+<p>其实这次重新捡起来 openSUSE 之后又体会到了一点以前使用 Arch 的时候并没有那么强烈的感受，就是我到底需要多少软件包。</p>
+<p>我并不知道我的系统里为什么会有那么多我根本用不到的东西，当然这和我以前动不动就装点奇奇怪怪的东西玩有很大的关系。很多东西装的时候也没考虑过以后怎么处理，不用了也就扔在那里了，几年下来就变成了现在这个样子。</p>
+<p>甚至在这次更新之前我也没想到我的 <code>/usr/lib/modules/</code> 里面还躺着那么多历史版本的 NVIDIA module。</p>
+<p>其实 openSUSE 的 zypper 本身也提供了一些查看这些包的方式：</p>
+<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;">
+<table style="border-spacing:0;padding:0;margin:0;border:0;"><tr><td style="vertical-align:top;padding:0;margin:0;border:0;">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">2
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">3
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">4
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">5
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">6
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">7
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">8
+</span></code></pre></td>
+<td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span><span style="color:#080;font-style:italic"># 仓库中已经不存在的已安装软件包</span>
+</span></span><span style="display:flex;"><span>zypper packages --orphaned
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#080;font-style:italic"># 不再被其他软件包需要的自动安装依赖</span>
+</span></span><span style="display:flex;"><span>zypper packages --unneeded
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#080;font-style:italic"># 检查已安装软件包的依赖关系</span>
+</span></span><span style="display:flex;"><span>sudo zypper verify
+</span></span></code></pre></td></tr></table>
+</div>
+</div><p>抽空看看能不能把这些历史遗留的东西处理一下算了。</p>
+<p>另外其实我一直以来比较喜欢 Arch 和 Gentoo 这两个发行版还有一个原因，就是我比较喜欢从一个相对干净的 base 开始一点点给自己添置东西的过程。</p>
+<p>需要什么就装什么，不需要的东西就不装。Gentoo 更进一步，甚至可以通过 USE flags 决定一个包需要哪些功能以及需要哪些依赖。</p>
+<p>对于我而言这种能够控制自己系统的感觉其实是相当有吸引力的，虽然最后总是会因为折腾装上一堆不知道什么时候才能再用一次的东西就是了。</p>
+<p>这也是为什么最近又有了去折腾 Gentoo 的想法，甚至专门买了一台机器。当然也有可能等我真的开始编译那一众东西的时候就不这么想了。</p>
+<p>不过 openSUSE 还是有一些我非常喜欢的特性的，包括 OBS、Btrfs 和 Snapper 的整合，以及 zypper 相当详细的依赖求解信息。虽然这次光是看依赖求解的信息就已经看得我有点蛋痛了。</p>
+<p>至于这个老将，既然都已经折腾到这个份上了，那就接着滚吧，总不能现在再给它格了。</p>
+<p>本来只是想开个 Linux 写点东西，结果到现在为止都在修 Linux，顺带还修了一下用来记录修 Linux 过程的博客。</p>
+<p>真就以折腾自己为乐。</p>
+<h2 id="不对我截图软件呢">不对！我截图软件呢？</h2>
+<p>本来想着给这篇文章补几张截图，结果发现 Spectacle 也没法正常启动了。从终端启动了一下：</p>
+<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;">
+<table style="border-spacing:0;padding:0;margin:0;border:0;"><tr><td style="vertical-align:top;padding:0;margin:0;border:0;">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">2
+</span></code></pre></td>
+<td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>spectacle: symbol lookup error: /lib64/libavformat.so.62:
+</span></span><span style="display:flex;"><span>undefined symbol: rist_peer_config_defaults_set_versioned
+</span></span></code></pre></td></tr></table>
+</div>
+</div><p>好嘛，怎么截个图还能和 ffmpeg 扯上关系的。</p>
+<p>顺着报错查了一下，发现是 <code>libavformat</code> 在运行时找不到 <code>librist</code> 提供的符号。KDE 的 Bugzilla 上也有人遇到了相同的问题，参见 <a href="https://bugs.kde.org/show_bug.cgi?id=526113">Bug 526113</a>。</p>
+<p>那就看看这两个包到底是什么情况：</p>
+<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;">
+<table style="border-spacing:0;padding:0;margin:0;border:0;"><tr><td style="vertical-align:top;padding:0;margin:0;border:0;">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">2
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">3
+</span></code></pre></td>
+<td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>zypper se -si librist4 libavformat62
+</span></span><span style="display:flex;"><span>zypper se -s -x librist4
+</span></span><span style="display:flex;"><span>ldd /lib64/libavformat.so.62 | grep rist
+</span></span></code></pre></td></tr></table>
+</div>
+</div><p>然后看到了一个相当有意思的结果：</p>
+<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;">
+<table style="border-spacing:0;padding:0;margin:0;border:0;"><tr><td style="vertical-align:top;padding:0;margin:0;border:0;">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">2
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">3
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">4
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">5
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">6
+</span></code></pre></td>
+<td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-text" data-lang="text"><span style="display:flex;"><span>S  | Name                | Version             | Repository
+</span></span><span style="display:flex;"><span>---+---------------------+---------------------+-------------
+</span></span><span style="display:flex;"><span>i  | libavformat62       | 8.1.3-1699.10.pm.27 | Packman
+</span></span><span style="display:flex;"><span>i  | libavformat62-32bit | 8.1.3-1699.10.pm.27 | Packman
+</span></span><span style="display:flex;"><span>i+ | librist4            | 0.2.7-2.6           | home:weearcm
+</span></span><span style="display:flex;"><span>i  | librist4-32bit      | 0.2.20-1.2          | openSUSE-OSS
+</span></span></code></pre></td></tr></table>
+</div>
+</div><p>原来是我自己以前打的包。</p>
+<p>由于自己的 OBS 仓库的优先级比官方仓库高，在前面执行 <code>dup --allow-vendor-change</code> 的时候，zypper 选择了我自己仓库里的 <code>librist4</code>。而这个包已经相当长的一段时间没有维护了，版本还停留在 0.2.7，官方仓库里的版本则已经到了 0.2.20。</p>
+<p>甚至 32bit 的库都是新版的，属实有点好笑。</p>
+<p>这里也体现出来了 rpm 的依赖检查的一个问题，虽然 <code>librist.so.4</code> 的 SONAME 没有发生变化，软件包的依赖关系也能够满足，但是旧版本的库并没有提供新版 ffmpeg 所需要的符号，实际运行的时候还是会炸。</p>
+<p>那直接将这个包切换回官方仓库就是了：</p>
+<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;">
+<table style="border-spacing:0;padding:0;margin:0;border:0;"><tr><td style="vertical-align:top;padding:0;margin:0;border:0;">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">2
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">3
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">4
+</span></code></pre></td>
+<td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>sudo zypper in <span style="color:#b62;font-weight:bold">\
+</span></span></span><span style="display:flex;"><span>  --from openSUSE-CQU-OSS <span style="color:#b62;font-weight:bold">\
+</span></span></span><span style="display:flex;"><span>  --allow-vendor-change <span style="color:#b62;font-weight:bold">\
+</span></span></span><span style="display:flex;"><span>  <span style="color:#b44">&#39;librist4=0.2.20-1.2&#39;</span>
+</span></span></code></pre></td></tr></table>
+</div>
+</div><p>然后检查一下对应的符号，再启动 Spectacle：</p>
+<div class="highlight"><div style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;">
+<table style="border-spacing:0;padding:0;margin:0;border:0;"><tr><td style="vertical-align:top;padding:0;margin:0;border:0;">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">2
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">3
+</span></code></pre></td>
+<td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
+<pre tabindex="0" style="background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>nm -D /lib64/librist.so.4 | grep rist_peer_config_defaults_set_versioned
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>spectacle
+</span></span></code></pre></td></tr></table>
+</div>
+</div><p>至于自己的 OBS 仓库，看来也得抽空考古一下了。当初为了满足自己的一些需求打了相当多的包，有些包在官方仓库里已经有了更新的版本，我自己却早就忘了这回事。</p>
+<p>前面还在说自己的仓库优先级不能降，转头就被自己几年前打的包给背刺。其余的等新本子到了装好 Gentoo 再说。</p>
+    </div>
+    
+    <div>
+      <ul class="post-copyright">
+        <li class="post-copyright-author"><strong>本文作者: </strong>weearc</li>
+        <li class="post-copyright-link"><strong>本文链接: </strong><a title="https://blog.weearc.top/posts/3287824328/" href="https://blog.weearc.top/posts/3287824328/">https://blog.weearc.top/posts/3287824328/</a></li>
+        <li class="post-copyright-license"><strong>版权声明: </strong>除特殊声明，转载需遵循 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank">CC BY-NC-SA 4.0</a></li>
+      </ul>
+    </div>
+    
+    <div class="tags">
+      
+        <a href="/tags/Linux">Linux</a>
+      
+        <a href="/tags/openSUSE">openSUSE</a>
+      
+        <a href="/tags/%e7%b3%bb%e7%bb%9f%e5%8d%87%e7%ba%a7">系统升级</a>
+      
+        <a href="/tags/Hugo">Hugo</a>
+      
+    </div>
+    
+    <div class="post-nav">
+      
+        <a class="pre" href="/posts/2504749448/" title="记最近回重庆的感悟和一点点思考">记最近回重庆的感悟和一点点思考</a>
+      
+      
+    </div>
+    
+    
+    <link rel="stylesheet" href="//unpkg.com/@waline/client@v3/dist/waline.css">
+
+<div id="vcomments" class=" v" data-class="v"></div>
+<script type="module">
+    import { init } from 'https://unpkg.com/@waline/client@v3/dist/waline.js';
+    if (window.location.pathname !== '/about/' && window.location.pathname !== '/frlink/') {
+        init({
+            el: '#vcomments',
+            comment: '.valine-comment-count',
+            serverURL: 'blog-comment-system.weearc.top',
+            emoji: ['//unpkg.com/@waline/emojis@1.2.0/tieba'],
+            search: false,
+            reaction: false,
+            lang: 'zh',
+            locale: {
+                placeholder: "Just so so",
+                link: "网址",
+            },
+            requiredMeta: ['nick','mail'],
+            imageUploader: false,
+            noCopyright: true,
+            noRss: true,
+
+        });
+        const locale_custom = {
+            "nick": "昵称（必填）",
+            "mail": "邮箱（必填）",
+            "link": "网址（https://）"
+        }
+        $('.wl-header-item').each(function(){
+            $(this).find('label').remove();
+            $(this).find('input').each(function(){
+                console.log($(this).attr('name'))
+                $(this).attr('placeholder', locale_custom[$(this).attr('name')]);
+            });
+        });
+        $(".wl-btn").each(function() {
+            if ($(this).text().trim() === '登录') {
+                $(this).remove();
+            }
+        })
+        $(".wl-meta-head").remove();
+        $('.wl-power').each(function(){
+            let jqueryLink = $('<a>').attr('href', 'https://jquery.com/').attr("target",'_blank').text('jQuery');
+            $(this).html($(this).html() + ' and ').append(jqueryLink);
+        });
+    }
+</script>
+
+    
+
+  </div>
+
+        </div>
+      </div>
+      
+      <div class="pure-u-1-4 hidden_mid_and_down">
+        <div id="sidebar">
+    
+<div class="widget">
+    <div class="search-form">
+        <input id="local-search-input" placeholder="搜索" type="text" name="q" results="0">
+        <div id="local-search-result"></div>
+    </div>
+</div>
+
+    <div class="widget">
+    <div class="widget__title">
+        <i class="fa fa-folder-o">分类</i>
+    </div>
+    <ul class="category-list">
+        
+            <li class="category-list__item">
+                <a class="category-list__link" href="https://blog.weearc.top/categories/android/">
+                    Android
+                </a>
+            </li>
+        
+            <li class="category-list__item">
+                <a class="category-list__link" href="https://blog.weearc.top/categories/archlinux/">
+                    Archlinux
+                </a>
+            </li>
+        
+            <li class="category-list__item">
+                <a class="category-list__link" href="https://blog.weearc.top/categories/blog/">
+                    Blog
+                </a>
+            </li>
+        
+            <li class="category-list__item">
+                <a class="category-list__link" href="https://blog.weearc.top/categories/hello-hexo/">
+                    Hello Hexo
+                </a>
+            </li>
+        
+            <li class="category-list__item">
+                <a class="category-list__link" href="https://blog.weearc.top/categories/hexo/">
+                    Hexo
+                </a>
+            </li>
+        
+            <li class="category-list__item">
+                <a class="category-list__link" href="https://blog.weearc.top/categories/hugo/">
+                    Hugo
+                </a>
+            </li>
+        
+            <li class="category-list__item">
+                <a class="category-list__link" href="https://blog.weearc.top/categories/kde/">
+                    Kde
+                </a>
+            </li>
+        
+            <li class="category-list__item">
+                <a class="category-list__link" href="https://blog.weearc.top/categories/minecraft/">
+                    Minecraft
+                </a>
+            </li>
+        
+            <li class="category-list__item">
+                <a class="category-list__link" href="https://blog.weearc.top/categories/opensuse/">
+                    OpenSUSE
+                </a>
+            </li>
+        
+            <li class="category-list__item">
+                <a class="category-list__link" href="https://blog.weearc.top/categories/php/">
+                    Php
+                </a>
+            </li>
+        
+            <li class="category-list__item">
+                <a class="category-list__link" href="https://blog.weearc.top/categories/tools/">
+                    Tools
+                </a>
+            </li>
+        
+            <li class="category-list__item">
+                <a class="category-list__link" href="https://blog.weearc.top/categories/%E4%B8%80%E8%A8%80/">
+                    一言
+                </a>
+            </li>
+        
+            <li class="category-list__item">
+                <a class="category-list__link" href="https://blog.weearc.top/categories/%E5%89%8D%E7%AB%AF/">
+                    前端
+                </a>
+            </li>
+        
+            <li class="category-list__item">
+                <a class="category-list__link" href="https://blog.weearc.top/categories/%E5%8D%9A%E5%AE%A2%E7%9B%B8%E5%85%B3/">
+                    博客相关
+                </a>
+            </li>
+        
+            <li class="category-list__item">
+                <a class="category-list__link" href="https://blog.weearc.top/categories/%E5%8D%9A%E5%AE%A2%E9%85%8D%E5%A5%97/">
+                    博客配套
+                </a>
+            </li>
+        
+            <li class="category-list__item">
+                <a class="category-list__link" href="https://blog.weearc.top/categories/%E5%AE%9E%E7%94%A8%E5%B7%A5%E5%85%B7/">
+                    实用工具
+                </a>
+            </li>
+        
+            <li class="category-list__item">
+                <a class="category-list__link" href="https://blog.weearc.top/categories/%E5%BE%85%E4%BF%AE%E6%94%B9/">
+                    待修改
+                </a>
+            </li>
+        
+            <li class="category-list__item">
+                <a class="category-list__link" href="https://blog.weearc.top/categories/%E5%BE%85%E5%A1%AB%E5%9D%91/">
+                    待填坑
+                </a>
+            </li>
+        
+            <li class="category-list__item">
+                <a class="category-list__link" href="https://blog.weearc.top/categories/%E6%80%9D%E8%80%83/">
+                    思考
+                </a>
+            </li>
+        
+            <li class="category-list__item">
+                <a class="category-list__link" href="https://blog.weearc.top/categories/%E6%9D%82%E8%AE%B0/">
+                    杂记
+                </a>
+            </li>
+        
+            <li class="category-list__item">
+                <a class="category-list__link" href="https://blog.weearc.top/categories/%E6%9D%82%E8%B0%88/">
+                    杂谈
+                </a>
+            </li>
+        
+            <li class="category-list__item">
+                <a class="category-list__link" href="https://blog.weearc.top/categories/%E6%B5%8B%E8%AF%95/">
+                    测试
+                </a>
+            </li>
+        
+            <li class="category-list__item">
+                <a class="category-list__link" href="https://blog.weearc.top/categories/%E7%8E%A9%E8%B5%8F/">
+                    玩赏
+                </a>
+            </li>
+        
+            <li class="category-list__item">
+                <a class="category-list__link" href="https://blog.weearc.top/categories/%E8%BD%AC%E8%BD%BD%E7%B2%BE%E5%93%81/">
+                    转载精品
+                </a>
+            </li>
+        
+            <li class="category-list__item">
+                <a class="category-list__link" href="https://blog.weearc.top/categories/%E8%BE%93%E5%85%A5%E6%B3%95/">
+                    输入法
+                </a>
+            </li>
+        
+            <li class="category-list__item">
+                <a class="category-list__link" href="https://blog.weearc.top/categories/%E9%9A%8F%E7%AC%94/">
+                    随笔
+                </a>
+            </li>
+        
+    </ul>
+</div>
+
+    <div class="widget">
+    <div class="widget__title">
+        <i class="fa fa-tag">
+            标签
+        </i>
+    </div>
+    <div class="tagcloud">
+        
+            <a href="https://blog.weearc.top/tags/android/">android</a>
+        
+            <a href="https://blog.weearc.top/tags/archlinux/">archlinux</a>
+        
+            <a href="https://blog.weearc.top/tags/blog/">blog</a>
+        
+            <a href="https://blog.weearc.top/tags/btrfs/">btrfs</a>
+        
+            <a href="https://blog.weearc.top/tags/debian/">debian</a>
+        
+            <a href="https://blog.weearc.top/tags/fcitx/">fcitx</a>
+        
+            <a href="https://blog.weearc.top/tags/fcitx5/">fcitx5</a>
+        
+            <a href="https://blog.weearc.top/tags/firefox/">firefox</a>
+        
+            <a href="https://blog.weearc.top/tags/firefox-nightly/">firefox-nightly</a>
+        
+            <a href="https://blog.weearc.top/tags/fish-shell/">fish shell</a>
+        
+            <a href="https://blog.weearc.top/tags/github-actions/">github actions</a>
+        
+            <a href="https://blog.weearc.top/tags/github-webhook/">github webhook</a>
+        
+            <a href="https://blog.weearc.top/tags/hello-word/">hello-word</a>
+        
+            <a href="https://blog.weearc.top/tags/hexo/">hexo</a>
+        
+            <a href="https://blog.weearc.top/tags/history-file/">history file</a>
+        
+            <a href="https://blog.weearc.top/tags/hugo/">hugo</a>
+        
+            <a href="https://blog.weearc.top/tags/js/">js</a>
+        
+            <a href="https://blog.weearc.top/tags/linux/">linux</a>
+        
+            <a href="https://blog.weearc.top/tags/manjaro/">manjaro</a>
+        
+            <a href="https://blog.weearc.top/tags/markdown/">markdown</a>
+        
+            <a href="https://blog.weearc.top/tags/minecraft/">minecraft</a>
+        
+            <a href="https://blog.weearc.top/tags/opensuse/">opensuse</a>
+        
+            <a href="https://blog.weearc.top/tags/pandoc/">pandoc</a>
+        
+            <a href="https://blog.weearc.top/tags/php/">php</a>
+        
+            <a href="https://blog.weearc.top/tags/redmi/">redmi</a>
+        
+            <a href="https://blog.weearc.top/tags/ubuntu/">ubuntu</a>
+        
+            <a href="https://blog.weearc.top/tags/xclip/">xclip</a>
+        
+            <a href="https://blog.weearc.top/tags/zenity/">zenity</a>
+        
+            <a href="https://blog.weearc.top/tags/zotero/">zotero</a>
+        
+            <a href="https://blog.weearc.top/tags/%E4%B8%80%E7%99%BE%E7%AF%87%E5%8D%9A%E6%96%87/">一百篇博文</a>
+        
+            <a href="https://blog.weearc.top/tags/%E4%B8%80%E8%A8%80/">一言</a>
+        
+            <a href="https://blog.weearc.top/tags/%E5%89%8D%E7%AB%AF/">前端</a>
+        
+            <a href="https://blog.weearc.top/tags/%E5%8D%87%E7%BA%A7/">升级</a>
+        
+            <a href="https://blog.weearc.top/tags/%E5%8D%9A%E5%AE%A2/">博客</a>
+        
+            <a href="https://blog.weearc.top/tags/%E5%8E%BB%E4%BB%96%E5%A6%88%E7%9A%84%E7%BD%91%E6%98%93%E4%BA%91/">去他妈的网易云</a>
+        
+            <a href="https://blog.weearc.top/tags/%E5%93%8D%E5%BA%94%E5%BC%8F/">响应式</a>
+        
+            <a href="https://blog.weearc.top/tags/%E5%AE%8C%E5%85%A8%E9%85%8D%E7%BD%AE/">完全配置</a>
+        
+            <a href="https://blog.weearc.top/tags/%E5%B0%8F%E7%B1%B3/">小米</a>
+        
+            <a href="https://blog.weearc.top/tags/%E5%BE%85%E4%BF%AE%E6%94%B9/">待修改</a>
+        
+            <a href="https://blog.weearc.top/tags/%E6%95%99%E7%A8%8B/">教程</a>
+        
+            <a href="https://blog.weearc.top/tags/%E6%9C%A8%E4%B8%8B%E3%82%86%E3%81%86%E3%81%8B/">木下ゆうか</a>
+        
+            <a href="https://blog.weearc.top/tags/%E6%9C%A8%E4%B8%8B%E4%BD%91%E9%A6%99/">木下佑香</a>
+        
+            <a href="https://blog.weearc.top/tags/%E6%9D%82%E8%AE%B0/">杂记</a>
+        
+            <a href="https://blog.weearc.top/tags/%E6%9D%82%E8%B0%88/">杂谈</a>
+        
+            <a href="https://blog.weearc.top/tags/%E6%9D%82%E9%A1%B9/">杂项</a>
+        
+            <a href="https://blog.weearc.top/tags/%E6%A8%A1%E7%89%88/">模版</a>
+        
+            <a href="https://blog.weearc.top/tags/%E6%AF%95%E4%B8%9A%E5%AD%A3/">毕业季</a>
+        
+            <a href="https://blog.weearc.top/tags/%E7%94%9F%E5%AD%98%E8%AE%B0%E5%BD%95/">生存记录</a>
+        
+            <a href="https://blog.weearc.top/tags/%E7%94%B5%E9%87%8F%E7%84%A6%E8%99%91/">电量焦虑</a>
+        
+            <a href="https://blog.weearc.top/tags/%E7%9F%A5%E4%B9%8E/">知乎</a>
+        
+            <a href="https://blog.weearc.top/tags/%E7%B3%BB%E7%BB%9F%E5%8D%87%E7%BA%A7/">系统升级</a>
+        
+            <a href="https://blog.weearc.top/tags/%E7%B3%BB%E7%BB%9F%E5%A4%87%E4%BB%BD/">系统备份</a>
+        
+            <a href="https://blog.weearc.top/tags/%E7%B3%BB%E7%BB%9F%E8%BF%81%E7%A7%BB/">系统迁移</a>
+        
+            <a href="https://blog.weearc.top/tags/%E7%BA%A2%E7%B1%B3-k30-pro/">红米 k30 pro</a>
+        
+            <a href="https://blog.weearc.top/tags/%E8%87%AA%E5%8A%A8%E5%8C%96%E9%83%A8%E7%BD%B2/">自动化部署</a>
+        
+            <a href="https://blog.weearc.top/tags/%E8%AF%81%E6%82%9F/">证悟</a>
+        
+            <a href="https://blog.weearc.top/tags/%E8%B7%AF%E7%94%B1%E5%99%A8/">路由器</a>
+        
+            <a href="https://blog.weearc.top/tags/%E8%BD%AC%E8%BD%BD%E6%96%87%E7%AB%A0/">转载文章</a>
+        
+            <a href="https://blog.weearc.top/tags/%E9%87%8D%E5%BA%86/">重庆</a>
+        
+            <a href="https://blog.weearc.top/tags/%E9%9A%8F%E7%AC%94/">随笔</a>
+        
+            <a href="https://blog.weearc.top/tags/%E9%A3%9F%E8%B0%B1/">食谱</a>
+        
+    </div>
+</div>
+
+</div>
+
+
+      </div>
+      
+      <div class="pure-u-1  pure-u-md-3-4 ">
+        
+    <footer id="footer">
+            <span>Copyright &copy; 2026 | <i class="fa fa-moon-o"></i><a href="https://blog.weearc.top/">weearc 的个人博客</a></span></br>
+        <span>
+            Powered by
+            <a href="https://gohugo.io/" rel="noopener noreferrer" target="_blank">Hugo</a> | Theme by
+            <a href="https://github.com/weearc" rel="noopener" target="_blank">weearc</a>
+        </span></br>
+        <div class="site-statistics">
+            <i class="fa fa-eye"></i> 总访问量 <span id="waline_site_pv" style="font-weight: bold;">...</span> 次 |
+            <i class="fa fa-user-md"></i> 访客数 <span id="waline_site_uv" style="font-weight: bold;">...</span> 人次
+        </div>
+        
+        <script>
+            window.WALINE_SERVER_URL = "https://blog-comment-system.weearc.top";
+        </script>
+        
+        <span>
+            <a href="http://beian.miit.gov.cn/" rel="noopener" target="_blank" style="border:none;">
+                辽ICP备2020011073号
+            </a>
+        </span>
+    </footer>
+    <script>
+    var htmlCopyButton = `
+    <div id="codeblock-titlebar">
+        <span id="lang-title" style="font-size: 5px"></span>
+        <button id="clipboard-btn" class="codecopy-btn tooltipped tooltipped-sw" aria-label="Copy to clipboard">
+            <span id="clipboard-btn-icon" class="fa fa-copy" aria-hidden="true"></span>
+            点击复制
+        </button>
+    </div>
+    `;
+
+    $('.highlight').each(function(index) {
+        $(this).prepend(htmlCopyButton)
+    });
+
+    $('.codecopy-btn').click(function() {
+        var parent = $(this).parent().parent();
+        var title = $(this).parent();
+        var siblingsNext = parent.children().not(title);
+        var tbody = siblingsNext.find('table tbody');
+        var td = tbody.find('tr:eq(0)').find('td:eq(1)');
+        if ('clipboard' in navigator) {
+            navigator.clipboard.writeText(td[0].textContent);
+
+            this.innerHTML = `
+            <span id="clipboard-btn-icon" class="fa fa-check" aria-hidden="true"></span>
+            已复制！
+            `;
+            setTimeout(() => {
+                this.innerHTML = `
+                <span id="clipboard-btn-icon" class="fa fa-copy" aria-hidden="true"></span>
+                点击复制
+                `;
+            }, 900);
+
+
+            return;
+        };
+    });
+</script>
+
+
+      </div>
+    </div>
+  </div>
+</body>
+</html>

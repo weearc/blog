@@ -5,13 +5,22 @@
         <link>https://blog.weearc.top/archives/</link>
         <description>Recent content in Archives on weearc 的个人博客</description>
         <language>zh</language>
-        <lastBuildDate>Sat, 05 Oct 2024 00:00:00 +0000</lastBuildDate>
+        <lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0800</lastBuildDate>
             <atom:link href="https://blog.weearc.top/archives/index.xml" rel="self" type="application/rss+xml" />
+            
+            <item>
+                <title>捡起来老将 openSUSE Tumbleweed 滚滚系统先</title>
+                <link>https://blog.weearc.top/posts/3287824328/</link>
+                <pubDate>Thu, 03 Dec 2026 00:00:00 +0800</pubDate>
+                <guid>https://blog.weearc.top/posts/3287824328/</guid>
+                <description>其实已经有相当长的一段时间没有使用 Linux 作为日常系统，主要是因为读研之后不得不长期生活在 Windows 下，各种仪器的软件不说，处理数据的一众软件在 Linux 下也没有什么特别好的替代品。然后我的 openSUSE Tumbleweed 就这么被晾了差不多八个月。</description>
+            </item>
+            
             
             <item>
                 <title>记最近回重庆的感悟和一点点思考</title>
                 <link>https://blog.weearc.top/posts/2504749448/</link>
-                <pubDate>Sat, 05 Oct 2024 00:00:00 +0000</pubDate>
+                <pubDate>Sat, 05 Oct 2024 00:00:00 +0800</pubDate>
                 <guid>https://blog.weearc.top/posts/2504749448/</guid>
                 <description>本打8月份过去重庆，结果因为诸多事情拖到了国庆节，见的人，遇到的事情，和一些想法</description>
             </item>
@@ -20,7 +29,7 @@
             <item>
                 <title>关于烦恼的一些思考</title>
                 <link>https://blog.weearc.top/posts/3729692222/</link>
-                <pubDate>Sat, 17 Feb 2024 00:00:00 +0000</pubDate>
+                <pubDate>Sat, 17 Feb 2024 00:00:00 +0800</pubDate>
                 <guid>https://blog.weearc.top/posts/3729692222/</guid>
                 <description>烦恼究竟从何而生，我不知道</description>
             </item>
@@ -29,7 +38,7 @@
             <item>
                 <title>定制hugo主题模板</title>
                 <link>https://blog.weearc.top/posts/469339652/</link>
-                <pubDate>Thu, 15 Feb 2024 00:00:00 +0000</pubDate>
+                <pubDate>Thu, 15 Feb 2024 00:00:00 +0800</pubDate>
                 <guid>https://blog.weearc.top/posts/469339652/</guid>
                 <description>还是hugo,但是不是同一个风味（还没写完）</description>
             </item>
@@ -38,7 +47,7 @@
             <item>
                 <title>测试页</title>
                 <link>https://blog.weearc.top/posts/2197/</link>
-                <pubDate>Tue, 13 Feb 2024 00:00:00 +0000</pubDate>
+                <pubDate>Tue, 13 Feb 2024 00:00:00 +0800</pubDate>
                 <guid>https://blog.weearc.top/posts/2197/</guid>
                 <description>测试用</description>
             </item>
@@ -47,7 +56,7 @@
             <item>
                 <title>记一次失败的从 Arch Linux 迁移到 Debian Sid 的经历</title>
                 <link>https://blog.weearc.top/posts/2866972811/</link>
-                <pubDate>Mon, 25 Sep 2023 00:00:00 +0000</pubDate>
+                <pubDate>Mon, 25 Sep 2023 00:00:00 +0800</pubDate>
                 <guid>https://blog.weearc.top/posts/2866972811/</guid>
                 <description>真就以折腾自己为乐。</description>
             </item>
@@ -56,7 +65,7 @@
             <item>
                 <title>记从 HEXO 迁移到 Hugo 安家之旅</title>
                 <link>https://blog.weearc.top/posts/2817549702/</link>
-                <pubDate>Mon, 08 May 2023 00:00:00 +0000</pubDate>
+                <pubDate>Mon, 08 May 2023 00:00:00 +0800</pubDate>
                 <guid>https://blog.weearc.top/posts/2817549702/</guid>
                 <description>过了生命周期的 nodejs 的玩具，那是真的蛋痛</description>
             </item>
@@ -65,7 +74,7 @@
             <item>
                 <title>在Archlinux上启用外接设备唤醒</title>
                 <link>https://blog.weearc.top/posts/4169015263/</link>
-                <pubDate>Sun, 07 May 2023 00:00:00 +0000</pubDate>
+                <pubDate>Sun, 07 May 2023 00:00:00 +0800</pubDate>
                 <guid>https://blog.weearc.top/posts/4169015263/</guid>
                 <description>我的新伙伴，HP 暗影精灵7，因为N卡毕竟太好用了，而且可以支持独显直出，在外接屏幕了以后拿来当作“台式机”了。</description>
             </item>
@@ -74,7 +83,7 @@
             <item>
                 <title>openwrt 随机 mac --- ip 地址重新分配</title>
                 <link>https://blog.weearc.top/posts/10719/</link>
-                <pubDate>Thu, 14 Oct 2021 10:43:50 +0000</pubDate>
+                <pubDate>Thu, 14 Oct 2021 10:43:50 +0800</pubDate>
                 <guid>https://blog.weearc.top/posts/10719/</guid>
                 <description>有点狗急跳墙的那个味道，不得已而为之</description>
             </item>
@@ -83,7 +92,7 @@
             <item>
                 <title>通过 GITHUB Actions 部署博客---腾讯云 Cloudbase 踩坑2</title>
                 <link>https://blog.weearc.top/posts/11375/</link>
-                <pubDate>Sat, 11 Sep 2021 00:23:15 +0000</pubDate>
+                <pubDate>Sat, 11 Sep 2021 00:23:15 +0800</pubDate>
                 <guid>https://blog.weearc.top/posts/11375/</guid>
                 <description></description>
             </item>
@@ -92,7 +101,7 @@
             <item>
                 <title>在 Linux 下生活你需要什么（软件包）</title>
                 <link>https://blog.weearc.top/posts/4448/</link>
-                <pubDate>Fri, 10 Sep 2021 22:36:04 +0000</pubDate>
+                <pubDate>Fri, 10 Sep 2021 22:36:04 +0800</pubDate>
                 <guid>https://blog.weearc.top/posts/4448/</guid>
                 <description>最近事情有点多,待完善</description>
             </item>
@@ -101,7 +110,7 @@
             <item>
                 <title>降低你的 Minecraft 存档版本</title>
                 <link>https://blog.weearc.top/posts/4518/</link>
-                <pubDate>Wed, 11 Aug 2021 13:10:57 +0000</pubDate>
+                <pubDate>Wed, 11 Aug 2021 13:10:57 +0800</pubDate>
                 <guid>https://blog.weearc.top/posts/4518/</guid>
                 <description>Mojang 《3</description>
             </item>
@@ -110,7 +119,7 @@
             <item>
                 <title>解决 Fish 不认 history 的问题</title>
                 <link>https://blog.weearc.top/posts/53128/</link>
-                <pubDate>Mon, 02 Aug 2021 18:29:31 +0000</pubDate>
+                <pubDate>Mon, 02 Aug 2021 18:29:31 +0800</pubDate>
                 <guid>https://blog.weearc.top/posts/53128/</guid>
                 <description>谁能想到用着用着就故障了呢...</description>
             </item>
@@ -119,7 +128,7 @@
             <item>
                 <title>Redmi K30 pro 完整体验(后篇)</title>
                 <link>https://blog.weearc.top/posts/34801/</link>
-                <pubDate>Wed, 24 Mar 2021 00:18:44 +0000</pubDate>
+                <pubDate>Wed, 24 Mar 2021 00:18:44 +0800</pubDate>
                 <guid>https://blog.weearc.top/posts/34801/</guid>
                 <description>用了这么大半年将近一年，虽然再看到类原生多少还是眼馋，虽然看到新机器也眼馋，但是感觉已经不是再像当初那样非常急迫地想要换机了。可能是环境变了，也可能是我自己变了。</description>
             </item>
@@ -128,7 +137,7 @@
             <item>
                 <title>hexo 主题模板改造记录 2</title>
                 <link>https://blog.weearc.top/posts/60875/</link>
-                <pubDate>Fri, 19 Feb 2021 17:17:28 +0000</pubDate>
+                <pubDate>Fri, 19 Feb 2021 17:17:28 +0800</pubDate>
                 <guid>https://blog.weearc.top/posts/60875/</guid>
                 <description>本来应该早几天写出来发出来的，但是那几天撸了个脚本，结果要写的也增加了啊...早知道能成为第一个工具轮子这么久就早点把博客完善了。</description>
             </item>
@@ -137,7 +146,7 @@
             <item>
                 <title>使用 github actions 部署博客到腾讯云</title>
                 <link>https://blog.weearc.top/posts/4529/</link>
-                <pubDate>Fri, 21 Aug 2020 17:31:23 +0000</pubDate>
+                <pubDate>Fri, 21 Aug 2020 17:31:23 +0800</pubDate>
                 <guid>https://blog.weearc.top/posts/4529/</guid>
                 <description>因为我本人也不是那么熟悉 GITHUB Actions 这玩意儿所以这篇文章仅仅针对性的告诉你怎样配置单单这个自动化部署而已。咕咕咕了很久也是时候应该把这篇补上了。</description>
             </item>
@@ -146,7 +155,7 @@
             <item>
                 <title>使用 Webhook 自动部署博客到服务器</title>
                 <link>https://blog.weearc.top/posts/49037/</link>
-                <pubDate>Tue, 11 Aug 2020 21:58:34 +0000</pubDate>
+                <pubDate>Tue, 11 Aug 2020 21:58:34 +0800</pubDate>
                 <guid>https://blog.weearc.top/posts/49037/</guid>
                 <description>本文所提到的大概还是有实用价值的，但是我个人应该是不会用在博客上了。至于为什么 &amp;hellip; 因为心态炸了，退掉了手里所剩的几台 vps ，没必要使用自动部署了，但是日后可能会用在 &lt;a href=&#34;https://mirrors.cqu.edu.cn/wiki/&#34;&gt;CQU mirror wiki&lt;/a&gt; 上。</description>
             </item>
@@ -155,7 +164,7 @@
             <item>
                 <title>[划水文] 给NAS的Ubuntu Server升级</title>
                 <link>https://blog.weearc.top/posts/60365/</link>
-                <pubDate>Tue, 02 Jun 2020 16:41:51 +0000</pubDate>
+                <pubDate>Tue, 02 Jun 2020 16:41:51 +0800</pubDate>
                 <guid>https://blog.weearc.top/posts/60365/</guid>
                 <description>在给 NAS 升级系统之前我是很忐忑的,毕竟以前有过 Ubuntu 升级滚挂的经历(桌面版)，稍微查了一下似乎没有给 Ubuntu Server 升级的，那我就自己水一篇算了，过程比桌面版稳定很多也不容易出现什么问题。</description>
             </item>
@@ -164,7 +173,7 @@
             <item>
                 <title>redmi K30 Pro 简评</title>
                 <link>https://blog.weearc.top/posts/155/</link>
-                <pubDate>Sun, 17 May 2020 23:05:40 +0000</pubDate>
+                <pubDate>Sun, 17 May 2020 23:05:40 +0800</pubDate>
                 <guid>https://blog.weearc.top/posts/155/</guid>
                 <description>今年换手机这个时间节点卡的非常不好，早一点有最末代 4G 旗舰机纷纷大降价，晚一点可能还有 5G 手机集体跳水。但是买了就买了。鄙人第三部纯小米家搭载 MIUI 的设备。</description>
             </item>
@@ -173,7 +182,7 @@
             <item>
                 <title>夜食食谱</title>
                 <link>https://blog.weearc.top/posts/1552/</link>
-                <pubDate>Wed, 08 Apr 2020 01:21:14 +0000</pubDate>
+                <pubDate>Wed, 08 Apr 2020 01:21:14 +0800</pubDate>
                 <guid>https://blog.weearc.top/posts/1552/</guid>
                 <description>最近晚上很容易饿，就自己摸索了一点简单的食谱出来。</description>
             </item>
@@ -182,7 +191,7 @@
             <item>
                 <title>[冷门向] 使用 mpv 打造专属播放器</title>
                 <link>https://blog.weearc.top/posts/162/</link>
-                <pubDate>Sun, 29 Mar 2020 20:53:56 +0000</pubDate>
+                <pubDate>Sun, 29 Mar 2020 20:53:56 +0800</pubDate>
                 <guid>https://blog.weearc.top/posts/162/</guid>
                 <description>全文已发布至重庆大学蓝盟微信公众号往期内容内，博客上的版本待修改完善。</description>
             </item>
@@ -191,7 +200,7 @@
             <item>
                 <title>一言 20200319</title>
                 <link>https://blog.weearc.top/posts/3498/</link>
-                <pubDate>Thu, 19 Mar 2020 01:32:52 +0000</pubDate>
+                <pubDate>Thu, 19 Mar 2020 01:32:52 +0800</pubDate>
                 <guid>https://blog.weearc.top/posts/3498/</guid>
                 <description>人完全可以为自己的愤怒而感到庆幸，因为它维系了自己的价值观。</description>
             </item>
@@ -200,7 +209,7 @@
             <item>
                 <title>有失公允？ 红米AC2100路由器体验</title>
                 <link>https://blog.weearc.top/posts/32494/</link>
-                <pubDate>Thu, 05 Mar 2020 16:12:35 +0000</pubDate>
+                <pubDate>Thu, 05 Mar 2020 16:12:35 +0800</pubDate>
                 <guid>https://blog.weearc.top/posts/32494/</guid>
                 <description>往年这个时间就已经回到学校了，今年算是个例外也正好给家里换一下老旧设备。</description>
             </item>
@@ -209,7 +218,7 @@
             <item>
                 <title>ArchLinux &#43; Windows10 双系统固态硬盘迁移</title>
                 <link>https://blog.weearc.top/posts/25676/</link>
-                <pubDate>Tue, 26 Nov 2019 20:22:54 +0000</pubDate>
+                <pubDate>Tue, 26 Nov 2019 20:22:54 +0800</pubDate>
                 <guid>https://blog.weearc.top/posts/25676/</guid>
                 <description>盼星星盼月亮终于拿到了心心念念的固态硬盘，终于能够有畅快淋漓的体验了。</description>
             </item>
@@ -218,7 +227,7 @@
             <item>
                 <title>fcitx5尝鲜(另付fcitx5输入法皮肤摸索)</title>
                 <link>https://blog.weearc.top/posts/14466/</link>
-                <pubDate>Fri, 25 Oct 2019 21:19:33 +0000</pubDate>
+                <pubDate>Fri, 25 Oct 2019 21:19:33 +0800</pubDate>
                 <guid>https://blog.weearc.top/posts/14466/</guid>
                 <description>原本搜狗输入法确实是真香的，但是架不住它总不更新问题一大堆。</description>
             </item>
@@ -227,7 +236,7 @@
             <item>
                 <title>杂谈</title>
                 <link>https://blog.weearc.top/posts/12326/</link>
-                <pubDate>Tue, 27 Aug 2019 21:20:57 +0000</pubDate>
+                <pubDate>Tue, 27 Aug 2019 21:20:57 +0800</pubDate>
                 <guid>https://blog.weearc.top/posts/12326/</guid>
                 <description>人大多数时候选择去做一件事，也许并不是为了获得什么，而是单纯的害怕空虚。</description>
             </item>
@@ -236,7 +245,7 @@
             <item>
                 <title>hexo主题模版改造记录</title>
                 <link>https://blog.weearc.top/posts/31380/</link>
-                <pubDate>Mon, 05 Aug 2019 23:37:27 +0000</pubDate>
+                <pubDate>Mon, 05 Aug 2019 23:37:27 +0800</pubDate>
                 <guid>https://blog.weearc.top/posts/31380/</guid>
                 <description>有时候就是心血来潮才想搞一些好玩的，假期一旦懒下来人就待完了。</description>
             </item>
@@ -245,7 +254,7 @@
             <item>
                 <title>使用zenity&#43;xclip实现文字复制粘贴</title>
                 <link>https://blog.weearc.top/posts/5960/</link>
-                <pubDate>Sun, 21 Jul 2019 19:27:40 +0000</pubDate>
+                <pubDate>Sun, 21 Jul 2019 19:27:40 +0800</pubDate>
                 <guid>https://blog.weearc.top/posts/5960/</guid>
                 <description>都多久了我也不太记得，网易云下竟然由于qt的某个问题不能使用fcitx输入中文了！WTF！不过我们可以曲线救国。</description>
             </item>
@@ -254,7 +263,7 @@
             <item>
                 <title>archlinux安装配置(3)</title>
                 <link>https://blog.weearc.top/posts/12422/</link>
-                <pubDate>Mon, 08 Jul 2019 23:22:05 +0000</pubDate>
+                <pubDate>Mon, 08 Jul 2019 23:22:05 +0800</pubDate>
                 <guid>https://blog.weearc.top/posts/12422/</guid>
                 <description>距离第一篇博文时隔快两年的更新。由于本次配置文件有问题，KDE直接罢工。修补无果于是决定重装。</description>
             </item>
@@ -263,7 +272,7 @@
             <item>
                 <title>使用pandoc撰写论文</title>
                 <link>https://blog.weearc.top/posts/1448/</link>
-                <pubDate>Thu, 02 May 2019 20:45:10 +0000</pubDate>
+                <pubDate>Thu, 02 May 2019 20:45:10 +0800</pubDate>
                 <guid>https://blog.weearc.top/posts/1448/</guid>
                 <description>&lt;h1 id=&#34;前言&#34;&gt;前言&lt;/h1&gt;&#xA;谁又说不可以呢？</description>
             </item>
@@ -272,7 +281,7 @@
             <item>
                 <title>hexo主题迁移and折腾记</title>
                 <link>https://blog.weearc.top/posts/6009/</link>
-                <pubDate>Sat, 06 Apr 2019 15:25:05 +0000</pubDate>
+                <pubDate>Sat, 06 Apr 2019 15:25:05 +0800</pubDate>
                 <guid>https://blog.weearc.top/posts/6009/</guid>
                 <description>老实说，其实为什么突然又开始折腾折腾主题了呢&amp;hellip;&amp;hellip;.因为&lt;em&gt;&lt;strong&gt;用NexT的人实在太多了&lt;/strong&gt;&lt;/em&gt;。而我又不想让别人打开发现“和某个某个人的很像”。那样就失去了折腾的必要。因此我决定切换主题。另：本文在调整的相对安逸之前会持续更新。</description>
             </item>
@@ -281,7 +290,7 @@
             <item>
                 <title>新年折腾记---从Manjaro迁移到Arch</title>
                 <link>https://blog.weearc.top/posts/30549/</link>
-                <pubDate>Wed, 06 Feb 2019 17:48:04 +0000</pubDate>
+                <pubDate>Wed, 06 Feb 2019 17:48:04 +0800</pubDate>
                 <guid>https://blog.weearc.top/posts/30549/</guid>
                 <description>新的一年，热爱折腾的我当然是从折腾开始新的一年了&amp;hellip;.</description>
             </item>
@@ -290,7 +299,7 @@
             <item>
                 <title>怀念，甚想念，无法想念其一</title>
                 <link>https://blog.weearc.top/posts/32312/</link>
-                <pubDate>Mon, 04 Feb 2019 23:41:25 +0000</pubDate>
+                <pubDate>Mon, 04 Feb 2019 23:41:25 +0800</pubDate>
                 <guid>https://blog.weearc.top/posts/32312/</guid>
                 <description>春节第一篇2333，顺便还是要吐槽一下，rime真心难调教，实在是太难受了，换回搜狗了。</description>
             </item>
@@ -299,7 +308,7 @@
             <item>
                 <title>搭建私人图床并使用</title>
                 <link>https://blog.weearc.top/posts/61150/</link>
-                <pubDate>Sat, 02 Feb 2019 23:27:37 +0000</pubDate>
+                <pubDate>Sat, 02 Feb 2019 23:27:37 +0800</pubDate>
                 <guid>https://blog.weearc.top/posts/61150/</guid>
                 <description>其实还是挺好用的？但是，由于图床挂掉，此文内容基本已废，将就看倒还可以。</description>
             </item>
@@ -308,7 +317,7 @@
             <item>
                 <title>编译安装gcc6.1</title>
                 <link>https://blog.weearc.top/posts/51180/</link>
-                <pubDate>Wed, 23 Jan 2019 18:12:53 +0000</pubDate>
+                <pubDate>Wed, 23 Jan 2019 18:12:53 +0800</pubDate>
                 <guid>https://blog.weearc.top/posts/51180/</guid>
                 <description>俗话说得好，一回生二回熟，但是时间长了也怕忘。离开了Gentoo那么久也懒得手动编译，但是偶尔也要复习一下为好。</description>
             </item>
@@ -317,7 +326,7 @@
             <item>
                 <title>生活好了，但是我想回到以前</title>
                 <link>https://blog.weearc.top/posts/21989/</link>
-                <pubDate>Mon, 07 Jan 2019 20:39:40 +0000</pubDate>
+                <pubDate>Mon, 07 Jan 2019 20:39:40 +0800</pubDate>
                 <guid>https://blog.weearc.top/posts/21989/</guid>
                 <description>&lt;h4 id=&#34;睡前聊一聊&#34;&gt;睡前聊一聊&lt;/h4&gt;&#xA;上次像这样写文章大概是很久以前的事情了，那我为何突然想起来这些？用我自己的话来讲，现在我才一点点感觉到，越是接触新技术、新产品，愈是变得更孤独。当然了，学技术可以当做一个例外，但是，如果可以不与这些新玩意儿接触，从某种角度上讲确实不想接触。</description>
             </item>
@@ -326,7 +335,7 @@
             <item>
                 <title>android课设-蓝牙助手</title>
                 <link>https://blog.weearc.top/posts/37370/</link>
-                <pubDate>Thu, 13 Dec 2018 20:41:19 +0000</pubDate>
+                <pubDate>Thu, 13 Dec 2018 20:41:19 +0800</pubDate>
                 <guid>https://blog.weearc.top/posts/37370/</guid>
                 <description>课设制作思路非常简单，就是制作一个蓝牙助手</description>
             </item>
@@ -335,7 +344,7 @@
             <item>
                 <title>php入门到入土1</title>
                 <link>https://blog.weearc.top/posts/33109/</link>
-                <pubDate>Wed, 28 Nov 2018 16:42:32 +0000</pubDate>
+                <pubDate>Wed, 28 Nov 2018 16:42:32 +0800</pubDate>
                 <guid>https://blog.weearc.top/posts/33109/</guid>
                 <description>入土是不可能入土的</description>
             </item>
@@ -344,7 +353,7 @@
             <item>
                 <title>Firefox每夜构建食用指南</title>
                 <link>https://blog.weearc.top/posts/55829/</link>
-                <pubDate>Sat, 25 Aug 2018 16:04:16 +0000</pubDate>
+                <pubDate>Sat, 25 Aug 2018 16:04:16 +0800</pubDate>
                 <guid>https://blog.weearc.top/posts/55829/</guid>
                 <description>可能和你想的不大一样，这是个不算完善的方法，但保证好用。</description>
             </item>
@@ -353,7 +362,7 @@
             <item>
                 <title>Hello World</title>
                 <link>https://blog.weearc.top/posts/16107/</link>
-                <pubDate>Sun, 12 Aug 2018 00:00:20 +0000</pubDate>
+                <pubDate>Sun, 12 Aug 2018 00:00:20 +0800</pubDate>
                 <guid>https://blog.weearc.top/posts/16107/</guid>
                 <description>&lt;h1 id=&#34;hello-world&#34;&gt;Hello World！&lt;/h1&gt;&#xA;Welcome to &lt;a href=&#34;https://hexo.io/&#34;&gt;Hexo&lt;/a&gt;! This is your very first post. Check &lt;a href=&#34;https://hexo.io/docs/&#34;&gt;documentation&lt;/a&gt; for more info. If you get any problems when using Hexo, you can find the answer in &lt;a href=&#34;https://hexo.io/docs/troubleshooting.html&#34;&gt;troubleshooting&lt;/a&gt; or you can ask me on &lt;a href=&#34;https://github.com/hexojs/hexo/issues&#34;&gt;GitHub&lt;/a&gt;.</description>
             </item>
@@ -362,7 +371,7 @@
             <item>
                 <title>youtuber木下ゆうか篇（一）</title>
                 <link>https://blog.weearc.top/posts/30769/</link>
-                <pubDate>Sun, 05 Aug 2018 18:12:04 +0000</pubDate>
+                <pubDate>Sun, 05 Aug 2018 18:12:04 +0800</pubDate>
                 <guid>https://blog.weearc.top/posts/30769/</guid>
                 <description>又一篇由于图床挂掉丧失乐趣的文章，但是不嫌弃的话，还是看看呗？</description>
             </item>
@@ -371,7 +380,7 @@
             <item>
                 <title>archlinux安装配置(2)</title>
                 <link>https://blog.weearc.top/posts/60769/</link>
-                <pubDate>Mon, 02 Jul 2018 21:21:49 +0000</pubDate>
+                <pubDate>Mon, 02 Jul 2018 21:21:49 +0800</pubDate>
                 <guid>https://blog.weearc.top/posts/60769/</guid>
                 <description>上一次我们配置了基础系统，这一次我们需要进行进一步的配置以使这个系统能够进行日称使用，至少来讲，不能出大问题。我们在上次的安装中已经结束了基础环境的配置。但是仍然需要后续的一些准备。</description>
             </item>
@@ -380,16 +389,16 @@
             <item>
                 <title>为什么我屏蔽了知乎？</title>
                 <link>https://blog.weearc.top/posts/12984/</link>
-                <pubDate>Mon, 02 Jul 2018 21:11:08 +0000</pubDate>
+                <pubDate>Mon, 02 Jul 2018 21:11:08 +0800</pubDate>
                 <guid>https://blog.weearc.top/posts/12984/</guid>
-                <description>别的我不知道反正我是先在路由器里执行了如下命令&amp;hellip;&amp;hellip;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;div style=&#34;background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&#xA;&lt;table style=&#34;border-spacing:0;padding:0;margin:0;border:0;&#34;&gt;&lt;tr&gt;&lt;td style=&#34;vertical-align:top;padding:0;margin:0;border:0;&#34;&gt;&#xA;&lt;pre tabindex=&#34;0&#34; style=&#34;background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code&gt;&lt;span style=&#34;white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f&#34;&gt;1&#xA;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&#xA;&lt;td style=&#34;vertical-align:top;padding:0;margin:0;border:0;;width:100%&#34;&gt;&#xA;&lt;pre tabindex=&#34;0&#34; style=&#34;background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-fallback&#34; data-lang=&#34;fallback&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    iptables -I FORWARD -d www.zhihu.com -J DROP&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&#xA;&lt;/div&gt;&#xA;&lt;/div&gt;</description>
+                <description>别的我不知道反正我是先在路由器里执行了如下命令&amp;hellip;&amp;hellip;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;div style=&#34;background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&#xA;&lt;table style=&#34;border-spacing:0;padding:0;margin:0;border:0;&#34;&gt;&lt;tr&gt;&lt;td style=&#34;vertical-align:top;padding:0;margin:0;border:0;&#34;&gt;&#xA;&lt;pre tabindex=&#34;0&#34; style=&#34;background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code&gt;&lt;span style=&#34;white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f&#34;&gt;1&#xA;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&#xA;&lt;td style=&#34;vertical-align:top;padding:0;margin:0;border:0;;width:100%&#34;&gt;&#xA;&lt;pre tabindex=&#34;0&#34; style=&#34;background-color:#f8f8f8;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-fallback&#34; data-lang=&#34;fallback&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    iptables -I FORWARD -d www.zhihu.com -J DROP&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&#xA;&lt;/div&gt;&#xA;&lt;/div&gt;</description>
             </item>
             
             
             <item>
                 <title>狂欢之夜，似乎内心也有些苦涩</title>
                 <link>https://blog.weearc.top/posts/34170/</link>
-                <pubDate>Mon, 18 Jun 2018 01:52:06 +0000</pubDate>
+                <pubDate>Mon, 18 Jun 2018 01:52:06 +0800</pubDate>
                 <guid>https://blog.weearc.top/posts/34170/</guid>
                 <description>今天不来谈技术，我们来说些柔软的东西。</description>
             </item>
@@ -398,7 +407,7 @@
             <item>
                 <title>2018-06-09</title>
                 <link>https://blog.weearc.top/posts/50563/</link>
-                <pubDate>Sat, 09 Jun 2018 22:21:14 +0000</pubDate>
+                <pubDate>Sat, 09 Jun 2018 22:21:14 +0800</pubDate>
                 <guid>https://blog.weearc.top/posts/50563/</guid>
                 <description>天气炎热，本来说好的义诊人一共没来几个。微型网友见面会了解一下，虽然还是很舒服的。</description>
             </item>
@@ -407,7 +416,7 @@
             <item>
                 <title>六月，我们</title>
                 <link>https://blog.weearc.top/posts/50906/</link>
-                <pubDate>Tue, 05 Jun 2018 21:32:35 +0000</pubDate>
+                <pubDate>Tue, 05 Jun 2018 21:32:35 +0800</pubDate>
                 <guid>https://blog.weearc.top/posts/50906/</guid>
                 <description>五月已经远去，儿童节已经过去了三天，如果没记错的话，毕业答辩也差不多在进行当中了。今天我们不来谈技术，来谈一谈更加柔软的东西。逐渐远离的五月，我们再犯一次五月病。</description>
             </item>
@@ -416,7 +425,7 @@
             <item>
                 <title>manjaro下生存报告</title>
                 <link>https://blog.weearc.top/posts/35108/</link>
-                <pubDate>Sun, 11 Feb 2018 00:24:29 +0000</pubDate>
+                <pubDate>Sun, 11 Feb 2018 00:24:29 +0800</pubDate>
                 <guid>https://blog.weearc.top/posts/35108/</guid>
                 <description>今天写这个不为别的，就为了现在在linux内核操作系统下生存暂时成功而进行记录。&#xA;&lt;h3 id=&#34;前言&#34;&gt;前言&lt;/h3&gt;&#xA;说实话，现在用linux也快６年了，也算是对各个系统的特性有所熟悉了。但是，根本称不上是所谓大佬什么的。毕竟，虽然也能写一些脚本啥的，也算是会编程啥的，但是和一下子会好几门语言的其他人相比，我还是太弱了。很喜欢开源社区的氛围，有时候却不知道要做些什么好，没法维护一些项目就</description>
             </item>
@@ -425,7 +434,7 @@
             <item>
                 <title>js从入门到坚持（转载）</title>
                 <link>https://blog.weearc.top/posts/38757/</link>
-                <pubDate>Tue, 26 Dec 2017 19:48:56 +0000</pubDate>
+                <pubDate>Tue, 26 Dec 2017 19:48:56 +0800</pubDate>
                 <guid>https://blog.weearc.top/posts/38757/</guid>
                 <description>&lt;em&gt;&lt;strong&gt;本手册的使用说明：&lt;/strong&gt;&lt;/em&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;按着顺序看就应该能懂，并且少走弯路&lt;/li&gt;&#xA;&lt;li&gt;👉👉👉 后面的链接为主要内容&lt;/li&gt;&#xA;&lt;li&gt;更多 后面的链接为补充内容，不一定需要看&lt;/li&gt;&#xA;&lt;li&gt;⚠️ 的意思是「需要注意的是」&lt;/li&gt;&#xA;&lt;/ol&gt;</description>
             </item>
@@ -434,7 +443,7 @@
             <item>
                 <title>archlinux安装配置(1)</title>
                 <link>https://blog.weearc.top/posts/7521/</link>
-                <pubDate>Sat, 12 Aug 2017 22:10:50 +0000</pubDate>
+                <pubDate>Sat, 12 Aug 2017 22:10:50 +0800</pubDate>
                 <guid>https://blog.weearc.top/posts/7521/</guid>
                 <description>&lt;h1 id=&#34;安装之前&#34;&gt;安装之前&lt;/h1&gt;&#xA;请确认：&#xA;&lt;blockquote&gt;&#xA;1.你安装arch Linux的目的是什么。是学习Linux吗？是为了装酷，还是寻求刺激？&lt;/br&gt;&#xA;2.你将安装它到哪里？是你正在使用的电脑上，是一个即将淘汰的旧电脑上，亦或是虚拟机中？&lt;/br&gt;&#xA;&lt;/blockquote&gt;</description>
             </item>
